@@ -291,22 +291,32 @@ def parse_detail_fields(description, html):
             "gaji_tertera": gaji, "jumlah_pelamar": appl}
 
 def extract_requirements(description, max_items=8):
+    """Ambil kalimat kebutuhan dari deskripsi.
+    PERBAIKAN 2026-12-04: fetch_detail meratakan deskripsi jadi SATU baris
+    panjang (semua whitespace jadi spasi), jadi pecah per baris (\n) tidak
+    pernah dapat apa-apa — satu baris >180 karakter selalu ditolak, lalu
+    fallback hanya mencari Python/Java/SQL/dll sehingga lowongan testing
+    (mis. UAT Tester AMK) dilaporkan "tidak ada kebutuhan" padahal deskripsi
+    lengkapnya ada. Sekarang pecah per KALIMAT / per bullet."""
     if not description:
         return []
     reqs = []
     keywords = ["experience", "pengalaman", "familiar", "proficient", "knowledge",
                 "skill", "ability", "must have", "required", "requirement",
-                "bachelor", "degree", "understanding"]
-    for line in description.replace("\r", "\n").split("\n"):
-        line = line.strip(" •-*•\t")
-        if 15 <= len(line) <= 180 and any(k in line.lower() for k in keywords) and line not in reqs:
+                "bachelor", "degree", "understanding", "qualification",
+                "candidate", "minimum", "preferred", "hands-on", "testing",
+                "test case", "test execution"]
+    parts = re.split(r"(?<=[.!])\s+|[\u2022\u25aa]\s*", description)
+    for part in parts:
+        line = part.strip(" \u2022\u25aa-*\t")
+        if 15 <= len(line) <= 200 and any(k in line.lower() for k in keywords) and line not in reqs:
             reqs.append(line)
         if len(reqs) >= max_items:
             break
     if not reqs:
         for sent in re.split(r"(?<=[.!])\s+", description):
-            if any(t in sent for t in ["Python", "Java", "JavaScript", "SQL", "React", "Go", "AWS", "Docker"]):
-                reqs.append(sent.strip()[:160])
+            if any(t in sent for t in ["Python", "Java", "JavaScript", "SQL", "React", "Go", "AWS", "Docker", "JIRA", "Kafka", "PostgreSQL", "TypeScript", ".NET", "C#"]):
+                reqs.append(sent.strip()[:180])
             if len(reqs) >= 3:
                 break
     return reqs
