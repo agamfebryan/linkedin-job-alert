@@ -1,1 +1,78 @@
-{"datePosted":"day","easyApplyOnly":false,"hardExcludeKeywords":["senior","lead","principal","manager","staff engineer","architect","head of","director","vp ","sales","marketing"],"level":"junior","location":"Indonesia","locationPreference":["Jakarta","Bandung","Surabaya","Yogyakarta","Tangerang","Bekasi","Remote","Hybrid"],"maxJobsPerSearch":10,"minScore":60,"mode":"FREE — tanpa Apify, tanpa token","mustHaveSkills":["JavaScript","Python","SQL","Git","HTML","CSS"],"niceToHaveSkills":["React","PostgreSQL","Docker","REST API","TypeScript"],"notification":"telegram-only","plan":"Fase 1 — Indonesia, Junior dulu. Luar negeri = plan lanjutan, belum aktif.","searchQueries":["Junior Backend Developer","Junior Frontend Developer","Junior Full Stack Developer","Junior Data Analyst","Junior Software Engineer","Junior QA Engineer"]}
+{
+  "datePosted": "day",
+  "easyApplyOnly": false,
+  "hardExcludeKeywords": [
+    "senior",
+    "lead",
+    "principal",
+    "manager",
+    "staff engineer",
+    "architect",
+    "head of",
+    "director",
+    "vp ",
+    "sales",
+    "marketing"
+  ],
+  "level": "junior",
+  "location": "Indonesia",
+  "locationPreference": [
+    "Jakarta",
+    "Bandung",
+    "Surabaya",
+    "Yogyakarta",
+    "Tangerang",
+    "Bekasi",
+    "Remote",
+    "Hybrid"
+  ],
+  "maxJobsPerSearch": 10,
+  "minScore": 60,
+  "mode": "FREE — tanpa Apify, tanpa token",
+  "mustHaveSkills": [
+    "JavaScript",
+    "Python",
+    "SQL",
+    "Git",
+    "HTML",
+    "CSS"
+  ],
+  "niceToHaveSkills": [
+    "React",
+    "PostgreSQL",
+    "Docker",
+    "REST API",
+    "TypeScript"
+  ],
+  "notification": "telegram-only",
+  "plan": "Fase 1 — Indonesia, Junior dulu. Luar negeri = plan lanjutan, belum aktif.",
+  "searchQueries": [
+    "Junior Backend Developer",
+    "Junior Frontend Developer",
+    "Junior Full Stack Developer",
+    "Junior Data Analyst",
+    "Junior Software Engineer",
+    "Junior QA Engineer"
+  ],
+  "jobspySites": [
+    "linkedin",
+    "indeed",
+    "seek"
+  ],
+  "countryIndeed": "indonesia",
+  "freshnessMaxHours": 48,
+  "maxDetailFetchesPerRun": 60,
+  "searchSleepMinSec": 3,
+  "searchSleepMaxSec": 7,
+  "detailSleepMinSec": 3,
+  "detailSleepMaxSec": 7,
+  "stopOn429After": 2,
+  "queryRotation": false,
+  "extraSources": {
+    "jobstreet": false,
+    "glints": false
+  },
+  "cvTopN": 10,
+  "cvProfilePath": "cv_profile.json",
+  "heartbeatOnFailureOnly": true
+}

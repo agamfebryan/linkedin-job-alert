@@ -1,0 +1,18 @@
+{
+  "_komentar": "TEMPLATE CONTOH — JANGAN isi dengan data asli sebelum membaca README bagian 'Pencocokan CV'. File ini berisi CONTOH (bukan CV user). Isi dengan skill + peran target + pengalamanmu sendiri, lalu ubah filled menjadi true. Bila filled=false atau skills kosong, pencocokan CV di-SKIP dan run tetap jalan normal.",
+  "filled": false,
+  "nama_contoh": "Contoh Nama",
+  "skills": [
+    "Python",
+    "JavaScript",
+    "SQL",
+    "Git",
+    "React"
+  ],
+  "target_roles": [
+    "Backend Developer",
+    "Software Engineer"
+  ],
+  "pengalaman_tahun": 1,
+  "notes": "Contoh: fresh graduate Informatika, pernah magang QA 3 bulan."
+}

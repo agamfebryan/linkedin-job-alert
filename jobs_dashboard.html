@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Lowongan — LinkedIn Job Alert</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         background: #f4f6f8; color: #1c2333; line-height: 1.5; }
+  header { background: #0a66c2; color: #fff; padding: 20px 16px; }
+  header h1 { margin: 0 0 4px; font-size: 1.4rem; }
+  header p { margin: 0; opacity: .85; font-size: .9rem; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+           gap: 12px; margin-bottom: 16px; }
+  .stat { background: #fff; border-radius: 10px; padding: 14px;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .stat .num { font-size: 1.8rem; font-weight: 700; color: #0a66c2; }
+  .stat .lbl { font-size: .85rem; color: #5b6472; }
+  .card { background: #fff; border-radius: 10px; padding: 14px 16px;
+          margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h2 { margin: 0 0 8px; font-size: 1.05rem; }
+  ul.chips { list-style: none; margin: 0; padding: 0;
+             display: flex; flex-wrap: wrap; gap: 8px; }
+  ul.chips li { background: #eef4fb; border: 1px solid #d6e4f2;
+                 border-radius: 999px; padding: 4px 12px; font-size: .9rem; }
+  ul.chips li strong { margin-left: 6px; color: #0a66c2; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem;
+           min-width: 720px; }
+  th, td { text-align: left; padding: 8px 10px;
+            border-bottom: 1px solid #e3e8ee; vertical-align: top; }
+  th { background: #f0f3f6; position: sticky; top: 0; }
+  td.score { font-weight: 700; color: #0a66c2; text-align: center; }
+  th.score { text-align: center; }
+  a { color: #0a66c2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { text-align: center; color: #5b6472; font-size: .85rem;
+           padding: 8px 16px 24px; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.15rem; }
+    .stat .num { font-size: 1.4rem; }
+    main { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dashboard Lowongan — LinkedIn Job Alert</h1>
+  <p>Dibuat: 2026-12-04 08:33:14 UTC &middot; 13 lowongan</p>
+</header>
+<main>
+  <div class="stats">
+    <div class="stat"><div class="num">13</div><div class="lbl">Total lowongan</div></div>
+    <div class="stat"><div class="num">74.8</div><div class="lbl">Rata-rata skor</div></div>
+    <div class="stat"><div class="num">3</div><div class="lbl">Skor &ge; 80</div></div>
+  </div>
+  <section class="card"><h2>Per Status</h2><ul class="chips"><li><span>Belum dilamar</span><strong>13</strong></li></ul></section>
+  <section class="card"><h2>Per Mode Kerja</h2><ul class="chips"><li><span>-</span><strong>11</strong></li><li><span>On-site</span><strong>1</strong></li><li><span>Remote</span><strong>1</strong></li></ul></section>
+  <section class="card"><h2>Per Sumber</h2><ul class="chips"><li><span>-</span><strong>13</strong></li></ul></section>
+  <section class="card">
+    <h2>Semua Lowongan (diurutkan skor tertinggi)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="score">Skor</th>
+            <th>Judul</th>
+            <th>Perusahaan</th>
+            <th>Lokasi</th>
+            <th>Tipe</th>
+            <th>Level</th>
+            <th>Mode</th>
+            <th>Sumber</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="score">86</td><td><a href="https://www.linkedin.com/jobs/view/4497817998" target="_blank" rel="noopener">Fullstack Developer - MODA</a></td><td>PT Astra International Tbk</td><td>Jakarta, Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">84</td><td><a href="https://www.linkedin.com/jobs/view/4497899206" target="_blank" rel="noopener">Back End Developer (AI Infrastructure)</a></td><td>Alignerr</td><td>Jakarta, Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>Remote</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">81</td><td><a href="https://www.linkedin.com/jobs/view/4487850139" target="_blank" rel="noopener">Information Technology Intern - Software Development</a></td><td>PT HM Sampoerna Tbk.</td><td>Surabaya, East Java, Indonesia</td><td>Full-time</td><td>Entry level</td><td>On-site</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">79</td><td><a href="https://www.linkedin.com/jobs/view/4495197198" target="_blank" rel="noopener">Applied Software Engineer (AI-Native)</a></td><td>DoiT</td><td>Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">78</td><td><a href="https://www.linkedin.com/jobs/view/4497603802" target="_blank" rel="noopener">Junior Software Engineer</a></td><td>Software System Solutions</td><td>Surabaya, East Java, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">78</td><td><a href="https://www.linkedin.com/jobs/view/4496969210" target="_blank" rel="noopener">Internship for Web Developer</a></td><td>Visible One - MM</td><td>Web, Papua, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">76</td><td><a href="https://www.linkedin.com/jobs/view/4497637038" target="_blank" rel="noopener">Junior Software Engineer (GO)</a></td><td>VLink Inc</td><td>Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">74</td><td><a href="https://www.linkedin.com/jobs/view/4497619364" target="_blank" rel="noopener">Junior Java Developer</a></td><td>VLink Inc</td><td>Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">74</td><td><a href="https://www.linkedin.com/jobs/view/4497100735" target="_blank" rel="noopener">Software Engineer</a></td><td>Indivara Group</td><td>Jakarta Metropolitan Area</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">68</td><td><a href="https://www.linkedin.com/jobs/view/4496919211" target="_blank" rel="noopener">System Engineer Odoo (Odoo Developer)</a></td><td>MSBU Konsultan</td><td>Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">68</td><td><a href="https://www.linkedin.com/jobs/view/4497823998" target="_blank" rel="noopener">Machine Learning Engineer - ADMO</a></td><td>PT Astra International Tbk</td><td>Jakarta, Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">63</td><td><a href="https://www.linkedin.com/jobs/view/4376059178" target="_blank" rel="noopener">Backend Engineer - Golang (SDE 1)</a></td><td>Kredivo Group</td><td>Jakarta Metropolitan Area</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+          <tr><td class="score">63</td><td><a href="https://www.linkedin.com/jobs/view/4497821969" target="_blank" rel="noopener">Data Engineer - GSI</a></td><td>PT Astra International Tbk</td><td>Jakarta, Jakarta, Indonesia</td><td>Full-time</td><td>Entry level</td><td>-</td><td>-</td><td>Belum dilamar</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer>Dashboard statis — dibuat otomatis dari jobs_database.csv.</footer>
+</body>
+</html>
