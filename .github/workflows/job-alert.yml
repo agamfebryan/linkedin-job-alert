@@ -42,10 +42,15 @@ jobs:
       - name: Run job alert script (GRATIS — tanpa Apify)
         run: python job_alert.py
 
+      # Adopsi 2026-12-04 (rekomendasi 8): dashboard HTML statis dari CSV.
+      # generate_dashboard.py hanya memakai standard library, tanpa network.
+      - name: Generate dashboard HTML statis
+        run: python generate_dashboard.py
+
       - name: Commit seen_jobs + database + report (dedupe antar run)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add seen_jobs.json jobs_database.csv jobs_report.md jobs_new.json || true
+          git add seen_jobs.json jobs_database.csv jobs_report.md jobs_new.json jobs_dashboard.html || true
           git diff --cached --quiet || git commit -m "Job alert: $(date -u +%Y-%m-%d_%H:%M) UTC"
           git push || echo "nothing to push / push gagal, cek log"
