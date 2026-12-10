@@ -1,1 +1,88 @@
-[]
+[
+  {
+    "id": "4499308928",
+    "title": "Application Developer",
+    "company": "PT Cyberindo Aditama (CBN)",
+    "location": "South Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4499308928",
+    "description": "Deskripsi Pekerjaan Mengembangkan dan mengoptimalkan proses pengembangan aplikasi dengan memanfaatkan AI Coding Agent seperti Codex atau Claude Code, mulai dari tahap analisis kebutuhan hingga deployment. Mengidentifikasi dan memetakan alur kerja pengembangan aplikasi, termasuk pembagian tugas antara AI Agent dan developer. Melakukan coding, debugging, code review, serta pengujian untuk memastikan kualitas dan keandalan aplikasi. Membangun dan memelihara dashboard monitoring untuk memantau performa AI Agent, progres pengembangan, serta kualitas kode. Melakukan evaluasi terhadap hasil kode yang dihasilkan AI, mengidentifikasi potensi masalah, dan menentukan perbaikan yang diperlukan. Mengintegrasikan proses pengembangan aplikasi dengan Git, API, dan pipeline CI/CD. Melakukan dokumentasi perubahan, kendala, hasil pengujian, serta memberikan rekomendasi untuk meningkatkan efisiensi proses pengembangan. Kualifikasi: Pendidikan minimal S1 Teknik Informatika Memahami penggunaan AI Coding Agent seperti Codex atau Claude Code dalam proses pengembangan aplikasi. Memahami Git, API integration, dan CI/CD pipeline. Memahami Software Development Life Cycle (SDLC), khususnya metodologi Agile/Scrum. Memahami konsep software testing, code review, regression testing, dan automated testing. Memiliki pemahaman mengenai teknologi Large Language Model (LLM), termasuk cara kerja, keterbatasan, dan evaluasi hasil AI. Mampu menganalisis log, mengidentifikasi akar permasalahan (Root Cause Analysis), serta melakukan troubleshooting. Memiliki kemampuan berpikir kritis, teliti, proaktif, dan bertanggung jawab dalam menyelesaikan pekerjaan. Mampu berkolaborasi dengan tim Product, Engineering, QA, dan DevOps serta mengomunikasikan solusi teknis dengan baik.",
+    "seniorityLevel": "Associate",
+    "employmentType": "Full-time",
+    "applicants": "124",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: South Jakarta, Jakarta, Indonesia",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Memahami konsep software testing, code review, regression testing, dan automated testing."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Memahami konsep software testing, code review, regression testing, dan automated testing."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": "S1 Teknik Informatika Memahami pen"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4379639599",
+    "title": "Backend Engineer - Python (SDE 2)",
+    "company": "Kredivo Group",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4379639599",
+    "description": "About The Job Design and implement product features and functionality for various FinAccel/ Kredivo sites and services Work with the Product, Business, and Sales teams to gather and understand requirements and deliver scalable solutions Write high quality, maintainable code Own parts of the system and continuously work to improve them in an agile environment. Benchmarking, load testing, diagnosing problems and helping create solutions Research and implement modern frameworks and technologies for back-end systems Participate in design discussions, reviews and propose/implement solutions to technical problems and challenges About You B.S, M.S, and/or PhD in Computer Science or equivalent 3+ years of working experience in the Software industry Well versed with Object Oriented Programming concepts Strong understanding of Data Structures, Algorithms, and Computer Science fundamentals Strong logical and innovative thinking, troubleshooting skills and diagnostic intuition, able to assess the business needs and reflect the value into the product design Experience working on one of follow programming language: Python, Java or C++ Good understanding of microservices architecture Proficient in HTTP, Web Services, OAuth and Restful APIs Familiar with Linux environment Experience working with cloud based systems and infrastructure services such as AWS, GCP, etc is a plus Good Communication skills Ability to work well in a team with a positive attitude Strong attention to details",
+    "seniorityLevel": "Mid-Senior level",
+    "employmentType": "Full-time",
+    "applicants": "200",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Skill cocok: Python",
+      "Belum terlihat: JavaScript, SQL, Git, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Benchmarking, load testing, diagnosing problems and helping create solutions Research and implement modern frameworks and technologies for back-end systems Participate in design di"
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Benchmarking, load testing, diagnosing problems and helping create solutions Research and implement modern frameworks and technologies for back-end systems Participate in design di"
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  }
+]
