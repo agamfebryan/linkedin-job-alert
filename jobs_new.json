@@ -1,1 +1,293 @@
-[]
+[
+  {
+    "id": "4503670121",
+    "title": ".NET Developer (.NET Core)",
+    "company": "Indocyber Global Teknologi, PT",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4503670121",
+    "description": "Placement: at one of our clients at Jakarta Area (BUMN Banking) Working System: Full WFO Employment Contract: PKWT/Contract (12 months duration) Requirements & Qualifications: Must have a Bachelor's degree (S1) Minimum 1 - 2 years of professional experience as .NET Developer Backend: Strong proficiency in C# .NET Core / ASP.NET Core Database: Experience with relational databases (MS SQL Server, PostgreSQL, or MySQL) Version Control: Proficiency with Git and modern branching workflows (GitHub, Azure DevOps, or GitLab).",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "12 months",
+    "gaji_tertera": "",
+    "_score": 76,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: SQL, Git, PostgreSQL",
+      "Belum terlihat: JavaScript, Python, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 13,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Placement: at one of our clients at Jakarta Area (BUMN Banking) Working System: Full WFO Employment Contract: PKWT/Contract (12 months duration) Requirements & Qualifications: Must"
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Placement: at one of our clients at Jakarta Area (BUMN Banking) Working System: Full WFO Employment Contract: PKWT/Contract (12 months duration) Requirements & Qualifications: Must"
+      ],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 1",
+      "pendidikan_min": "Bachelor's degree"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4503679050",
+    "title": "(Junior-Intermediate) SAP ABAP",
+    "company": "Entrepreneur Trust Digital | Entrust Digital",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4503679050",
+    "description": "PT. Entrepreneur Trust Digital provide clients with our professional team which are adapt with all the latest technologies. Our services in IT Outsourcing are an efficient way to deliver IT solutions to any business to boost business performance. We are looking for talented individuals in SAP ABAP Requirement: Min 1,5 years of experience as SAP ABAP Consultant (WAJIB) Farmiliar with RICEF-W, BADI, User Exit, atau Enhancement Framework, Report Classical & ALV (ABAP List Viewer) Farmiliar with design system, database, query, programming, job, scheduler, testing, deploy Experience in developing SAP integration program with other system (WAJIB) SDLC (agile/scrum/waterfall) Job type: Contract Fulltime Onsite - Jakarta Working Onsite: Monday-Friday; (WFO)",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 5",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4502858514",
+    "title": "Laravel Programmer Intern Batch Januari 2027 (PAID)",
+    "company": "RWE Digital Agency",
+    "location": "Greater Yogyakarta",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4502858514",
+    "description": "Javas Teknologi Lamar Sekarang Indikator Kelengkapan Profil Profil Foto Profil Riwayat Pendidikan Kemampuan Deskripsi Lowongan Laravel Programmer (Intern) bertugas untuk membangun aplikasi website berbasis framework PHP Laravel dengan berbagai macam versi. Pemahaman mendalam tentang framework laravel menjadi keharusan seorang Laravel Programmer. Selain itu memastikan validasi dan keamanan data dalam aplikasi adalah hal yang esensial untuk diperhatikan. Sebagai Laravel Programmer, Anda juga akan bekerjasama dengan tim satu divisi, lintas divisi, dan lintas entitas. Anda harus dapat memberikan kontribusi baik itu ide tentang teknologi, melakukan analisis dari sisi teknis, dan membangun komunikasi yang baik dengan rekan kerja. Kualifikasi Mengerti konsep dasar Website dan pemrograman website. Keinginan yang kuat untuk belajar bahasa pemrograman PHP. Keinginan yang kuat untuk belajar framework PHP Laravel. Keinginan yang kuat untuk belajar DBMS MySQL. Keinginan yang kuat untuk belajar HTML, CSS, dan Javascript. Memilik kemampuan problem solving, dan ingin terus belajar. Punya rasa ingin tahu yang tinggi tentang perkembangan teknologi. Bersedia magang paling minimal 6 bulan Bagikan Lowongan Facebook Twitter LinkedIn Whatsapp Pinterest Denah Kantor",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Internship",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 75,
+    "_reasons": [
+      "Lokasi cocok: Greater Yogyakarta",
+      "Skill cocok: JavaScript, SQL, HTML, CSS",
+      "Belum terlihat: Python, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 20,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Javas Teknologi Lamar Sekarang Indikator Kelengkapan Profil Profil Foto Profil Riwayat Pendidikan Kemampuan Deskripsi Lowongan Laravel Programmer (Intern) bertugas untuk membangun ",
+      "Keinginan yang kuat untuk belajar DBMS MySQL.",
+      "Keinginan yang kuat untuk belajar HTML, CSS, dan Javascript."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [
+        "Javas Teknologi Lamar Sekarang Indikator Kelengkapan Profil Profil Foto Profil Riwayat Pendidikan Kemampuan Deskripsi Lowongan Laravel Programmer (Intern) bertugas untuk membangun "
+      ],
+      "umum": [
+        "Keinginan yang kuat untuk belajar DBMS MySQL.",
+        "Keinginan yang kuat untuk belajar HTML, CSS, dan Javascript."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4503634548",
+    "title": "Java Developer (webmethod)",
+    "company": "AVOWS INFO SOLUTIONS PRIVATE LIMITED",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4503634548",
+    "description": "Kualifikasi: Memiliki pengalaman minimal 3 tahun sebagai Java Developer (middle level) Menguasai Java, Spring Boot dan Webmethods. Memiliki pengalaman dalam industri banking/financial menjadi nilai plus. Memahami REST API, microservices, dan backend development. Memiliki kemampuan analisis dan problem solving yang baik. Bersedia bekerja secara onsite (WFO).",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 66,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: REST API",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 3,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Kualifikasi: Memiliki pengalaman minimal 3 tahun sebagai Java Developer (middle level) Menguasai Java, Spring Boot dan Webmethods.",
+      "Memiliki pengalaman dalam industri banking/financial menjadi nilai plus."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [
+        "Kualifikasi: Memiliki pengalaman minimal 3 tahun sebagai Java Developer (middle level) Menguasai Java, Spring Boot dan Webmethods.",
+        "Memiliki pengalaman dalam industri banking/financial menjadi nilai plus."
+      ],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4503663095",
+    "title": "Java Software Engineer",
+    "company": "MSBU Konsultan",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4503663095",
+    "description": "Java DeveloperJob SummaryWe are looking for a talented Java Developer with 3 years of professional experience to design, develop, and maintain scalable enterprise applications. The ideal candidate has strong experience in Java development, RESTful APIs, database management, and collaborative software development practices.Key ResponsibilitiesDesign, develop, test, and maintain high-quality Java applications. Develop and maintain RESTful APIs using JSON. Write clean, efficient, and maintainable code following software development best practices. Collaborate with Business Analysts, QA Engineers, UI/UX Designers, and other developers throughout the Software Development Life Cycle (SDLC). Troubleshoot, debug, and resolve application issues. Optimize application performance and ensure system reliability. Participate in code reviews and contribute to continuous improvement initiatives. Maintain technical documentation and support application deployment when required. Requirements Bachelor's degree in Computer Science, Information Systems, Information Technology, or a related field. Minimum 3 years of experience as a Software Developer, Java Developer, or a similar role. Strong proficiency in Java programming. Experience developing applications using Spring Boot. Experience designing, developing, and testing RESTful APIs (REST/JSON). Strong knowledge of SQL and experience with relational databases such as MySQL or PostgreSQL. Familiarity with MongoDB or other NoSQL databases is a plus. Experience using Git and collaboration platforms such as GitHub or GitLab. Strong understanding of object-oriented programming (OOP), software design principles, and SDLC. Excellent analytical, problem-solving, and communication skills. Ability to work independently as well as collaboratively within a development team. Preferred QualificationsFamiliarity with frontend technologies such as React.js. Experience working in Agile/Scrum development environments. Knowledge of Docker, CI/CD pipelines, or cloud platforms (AWS, Azure, or GCP) is a pl REQUIRED STACKS: Java Spring Boot and TAFJ (Temenos Application Framework for Java)",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 82,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: SQL, Git, React, PostgreSQL, Docker",
+      "Belum terlihat: JavaScript, Python, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 19,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Java DeveloperJob SummaryWe are looking for a talented Java Developer with 3 years of professional experience to design, develop, and maintain scalable enterprise applications.",
+      "Optimize application performance and ensure system reliability.",
+      "Maintain technical documentation and support application deployment when required.",
+      "Requirements Bachelor's degree in Computer Science, Information Systems, Information Technology, or a related field.",
+      "Minimum 3 years of experience as a Software Developer, Java Developer, or a similar role.",
+      "Experience developing applications using Spring Boot.",
+      "Experience designing, developing, and testing RESTful APIs (REST/JSON).",
+      "Strong knowledge of SQL and experience with relational databases such as MySQL or PostgreSQL."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Maintain technical documentation and support application deployment when required.",
+        "Strong understanding of object-oriented programming (OOP), software design principles, and SDLC.",
+        "Knowledge of Docker, CI/CD pipelines, or cloud platforms (AWS, Azure, or GCP) is a pl REQUIRED STACKS: Java Spring Boot and TAFJ (Temenos Application Framework for Java)"
+      ],
+      "nice": [
+        "Familiarity with MongoDB or other NoSQL databases is a plus.",
+        "Preferred QualificationsFamiliarity with frontend technologies such as React.js."
+      ],
+      "pengalaman": [
+        "Java DeveloperJob SummaryWe are looking for a talented Java Developer with 3 years of professional experience to design, develop, and maintain scalable enterprise applications.",
+        "Minimum 3 years of experience as a Software Developer, Java Developer, or a similar role.",
+        "Experience developing applications using Spring Boot.",
+        "Experience designing, developing, and testing RESTful APIs (REST/JSON).",
+        "Strong knowledge of SQL and experience with relational databases such as MySQL or PostgreSQL.",
+        "Experience using Git and collaboration platforms such as GitHub or GitLab.",
+        "Experience working in Agile/Scrum development environments."
+      ],
+      "pendidikan": [
+        "Requirements Bachelor's degree in Computer Science, Information Systems, Information Technology, or a related field."
+      ],
+      "umum": [
+        "Optimize application performance and ensure system reliability.",
+        "Excellent analytical, problem-solving, and communication skills.",
+        "Ability to work independently as well as collaboratively within a development team."
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": "Bachelor's degree in Computer Science"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4503650967",
+    "title": "IT Java Developer",
+    "company": "PT Idea Kolaborasi Utama (Ideaco)",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4503650967",
+    "description": "Job Descriptions: Develop and maintain Core Banking modules, customisations, interfaces and reports based on approved FSDs Develop and maintain integration between Core Banking and digital applications, middleware and the Credit Card System Perform unit testing and hand over unit test evidence before SIT Fix defects from SIT, UAT and production within SLA Support L3 Core Banking incident analysis, including batch and End-of-Day (EOD) issues Prepare release packages, deployment notes and rollback plans for the bank’s change management Keep all source code in the bank’s repository and follow the bank’s coding standards Qualifications: 2-5 years in Java development Java and OOP; Spring Boot and RESTful API Core Banking integration with digital apps, middleware and Credit Card System Java Report or SAP Crystal Report JBoss log analysis JavaScript and jQuery Debugging and bug fixing",
+    "seniorityLevel": "Mid-Senior level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 65,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Skill cocok: JavaScript, Git",
+      "Belum terlihat: Python, SQL, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 10,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Job Descriptions: Develop and maintain Core Banking modules, customisations, interfaces and reports based on approved FSDs Develop and maintain integration between Core Banking and"
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Job Descriptions: Develop and maintain Core Banking modules, customisations, interfaces and reports based on approved FSDs Develop and maintain integration between Core Banking and"
+      ],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  }
+]
