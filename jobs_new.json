@@ -1,1 +1,140 @@
-[]
+[
+  {
+    "id": "4503842222",
+    "title": "Full Stack Developer",
+    "company": "Yatech Studio",
+    "location": "Kediri, East Java, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4503842222",
+    "description": "Home Portfolio Career Blog English Indonesia Home Portfolio Career Blog AI CV Reviewer Full Stack Developer Junior Kediri, Indonesia WFO - Full-time open Apply Now We’re hiring Full Stack Developer Job Description We are looking for a full stack developer to build web applications, from the interface to the API and database. We use AI as a tool to work faster, while technical decisions and responsibility for the code you ship stay with you. If you enjoy understanding how code works, beyond vibe coding, we would love to meet you. Requirements Experience building web applications with TypeScript, React, and Next.js Experience building REST APIs with Node.js or Bun Experience with PostgreSQL or MySQL, and Git Able to design solutions and debug problems on your own Comfortable working with AI tools, and able to read, correct, test, and explain the code they produce Careful with data security, including keeping passwords, API keys, and client data out of AI tools Minimum 1 year of experience Good communication skills Nice to have: experience with TailwindCSS Nice to have: experience writing automated tests If you are interested in this position, please send your resume and portfolio to office@yatech.id Home Portfolio Career Blog Yatech Studio. All rights reserved © 2021",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 77,
+    "_reasons": [
+      "Skill cocok: SQL, Git, CSS, React, PostgreSQL, REST API",
+      "Belum terlihat: JavaScript, Python, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 27,
+      "lokasi": 0,
+      "level": 0
+    },
+    "_requirements": [
+      "If you enjoy understanding how code works, beyond vibe coding, we would love to meet you."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "If you enjoy understanding how code works, beyond vibe coding, we would love to meet you."
+      ],
+      "pengalaman_tahun": "min 1",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4506106002",
+    "title": "Software Engineering Intern",
+    "company": "Alta Exchange",
+    "location": "Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4506106002",
+    "description": "The Company You’ll Join ‍ Alta, formerly known as Fundnel, is Southeast Asia’s largest digital marketplace for alternative investments. Alta gives investors direct access to invest and trade in a wide range of curated alternative assets, from direct investment into early to late-stage private companies, PE/VC funds, asset-backed securities of luxury assets, real estate and more. ‍ As a licensed integrated marketplace, Alta brings the trading and distribution of securities, fund management, and exchange solutions under one roof. Through its blockchain-powered exchange, Alta is also able to support tokenization, digital custody, and trading of alternative assets. ‍ Today, while more investors are looking to increase their allocation to alternative assets, the high costs of investing and illiquidity of private markets can often give many investors pause. Alta makes it easier and more efficient than ever for investors to trade tokenized alternative assets at smaller, fractionalized blocks, thereby enhancing liquidity in the private markets, and bringing alternative assets to all. ‍ Since 2016, Alta has completed over 1,500 transactions valued in excess of US$600 million and has created access for investors to invest in over US$22 billion worth of mandated opportunities globally. ‍ Alta is headquartered in Singapore and operates offices globally. Job Purpose Internships at Alta are different. You won’t be put on make-work projects or tasks with minimal value to the business. As a Software Engineering Intern at Alta, you will have the opportunity to develop your full-stack software skills working on business-critical product features as a key member of one of our software teams, alongside a team of broadly experienced, supportive engineers. Our extensive ecosystem spans B2C to B2B, and our stack covers Blockchain, DeFi, API/service-driven architectures, serverless infrastructure, data pipelines, front-end frameworks and no-code platforms are all key elements of our technological ecosystem that you will be exposed to. As with all engineers in our teams, your job doesn’t stop at writing code. You’ll be a key technical stakeholder in our feature planning process, helping to map complex business requirements to technical solutions and offering your ideas and opinions. We build quickly but carefully – the security and privacy of our investors and partners is paramount, so you’ll be keeping these front-of-mind throughout all of the work that you do. We’re a supportive, social, and entrepreneurial team of former investment bankers, technologists and strategists. Clear, honest communication is key to everything we do. The Sorts Of Things You’ll Be Doing Working on one or more of our technical teams as a key contributor to our code base Participating in code reviews within and outside of your team to help continuously improve the quality of our code In close conjunction with your manager and mentors, proactively setting and monitoring progress toward your development goals Having the opportunity to own your own deliverables, working with business stakeholders and peers on your team from planning through to release Contributing to the continued development of our infrastructure and CI/CD pipelines Adding to our automated testing framework Keeping up to date with the latest in tooling and industry best practice, ensuring that we’re constantly discussing, evaluating and implementing the best Expressing your ideas, opinions and feedback on our tech stack, tooling and culture to ensure we’re always improving as a technology team and as a company As our Software Engineering intern, we know you’ll be doing significant learning on the job. That said, we’re hoping from Day 1 you’ll bring: Good knowledge of at least one object-oriented and/or functional programming language. We have JavaScript/Node, Python, GoLang, Rails and others in our ecosystem stack but we’re not too picky with what you’ve used before Some experience with source control systems like Github or Bitbucket, and how they work within a team Basic knowledge of relational databases, and how they differ from non-relational ones The basic principles of APIs Beyond the technology, we also hope you’ve got some interest in: Financial services, particularly the investment space An appreciation for experimentation and designing systems/processes that accommodate business and technical agility Food! We talk about it a lot :) As a close-knit, social team we generally prefer to work together in person at one of our offices. That said, we provide a flexible working environment that is adaptable to periods of working from home. ‍ Thanks for reading. We’re looking forward to meeting you! Team Alta We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate. As a company, we value fairness, transparency and build our teams around these values. Check out our careers page to get to know us better as you think about your next step with us!",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Internship",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 70,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
+      "Skill cocok: JavaScript, Python, Git",
+      "Belum terlihat: SQL, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 15,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "You’ll be a key technical stakeholder in our feature planning process, helping to map complex business requirements to technical solutions and offering your ideas and opinions.",
+      "That said, we’re hoping from Day 1 you’ll bring: Good knowledge of at least one object-oriented and/or functional programming language.",
+      "Team Alta We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [
+        "Team Alta We are an equal opportunity employer and are committed to providing a positive interview experience for every candidate."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "You’ll be a key technical stakeholder in our feature planning process, helping to map complex business requirements to technical solutions and offering your ideas and opinions.",
+        "That said, we’re hoping from Day 1 you’ll bring: Good knowledge of at least one object-oriented and/or functional programming language."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504908790",
+    "title": "Full Stack Developer",
+    "company": "Start Education",
+    "location": "Tangerang, Banten, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504908790",
+    "description": "Role Description This is a full-time and , on-site Full Stack Developer role based in Tangerang. Role Descriptions Develop and maintain our website and API, ensuring high performance, scalability, and security. Implement front-end features using HTML, CSS, and JavaScript, while adhering to best practices and design principles. Collaborate with team members to conceptualize, plan, and implement new features and enhancements. Create reusable code and libraries to streamline development and promote code reusability. Write unit tests to ensure the reliability and stability of the codebase. Optimize the website for maximum speed and efficiency, employing techniques such as caching and code minification. Identify and address performance and security issues, following back-end best practices and industry standards. Participate in system design discussions and code reviews to maintain code quality and consistency. Stay updated on emerging technologies and explore opportunities to integrate new tools and frameworks into our development process. Develop internal tools and utilities to streamline the development workflow and improve productivity. Requirements 2-3 years of experience with hands on experience building website (software development experience would be a plus) Bachelor degree in Computer Science, Information Technology or Information System Strong knowledge of front-end and back-end development, preferably using TypeScript, Node.js, React, NEX Good understanding of SQL and PostgreSQL Ability to pay attention to small details in code, design, and implementation to ensure high-quality outcomes. Comfortable working in a fast paced working environment and collaborating with cross-functional teams. A portfolio showcasing your past projects is mandatory Good written and spoken English",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 92,
+    "_reasons": [
+      "Lokasi cocok: Tangerang, Banten, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: JavaScript, SQL, HTML, CSS, React, PostgreSQL",
+      "Belum terlihat: Python, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 29,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Role Descriptions Develop and maintain our website and API, ensuring high performance, scalability, and security.",
+      "Create reusable code and libraries to streamline development and promote code reusability.",
+      "Write unit tests to ensure the reliability and stability of the codebase."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Role Descriptions Develop and maintain our website and API, ensuring high performance, scalability, and security.",
+        "Create reusable code and libraries to streamline development and promote code reusability.",
+        "Write unit tests to ensure the reliability and stability of the codebase."
+      ],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  }
+]
