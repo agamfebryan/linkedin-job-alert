@@ -1,1 +1,755 @@
-[]
+[
+  {
+    "id": "4506154140",
+    "title": "Back End Engineer (Enterprise Efficiency) - Sea Labs",
+    "company": "Sea",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4506154140",
+    "description": "About the Team: About Sea Labs Indonesia Sea Labs is at the core of the Sea platforms development, supporting diverse business lines from e-commerce, supply chain, games, payment, and finance, among many others. The strong growth and unique positioning of Sea's e-commerce business, Shopee, spurred the launch of Sea Labs Indonesia. Since its inception, the group of passionate engineers has charted the course to drive the best experience for our users in Indonesia, many of which solutions are even adapted to other markets in the region. Sea's hyper-growing business scale has transformed most \"innocent\" problems into huge technical challenges, and there is no better place to experience world-class projects first-hand if you love technologies as much as we do. Together with our passionate and driven teams, you'll get to develop your skills, build on industry knowledge, and collaborate with global teams in a dynamic space. Browse our Sea Labs Indonesia team openings to see how you can make an impact with us. About Team The Enterprise Efficiency team is dedicated to transforming workplace productivity through seamless integration of enterprise communication, open platform capabilities, and management systems covering HR, finance, and operational tools. Our products power the daily workflows of thousands of employees across Sea group companies. Our product lines include SeaTalk (enterprise communication and collaboration platform) and PFMS (people and financial management system). We are currently driving enterprise initiatives where we actively leverage AI-powered tools and LLM integrations to enhance product capabilities and accelerate engineering workflows. Job Description: Develop and maintain backend services for enterprise-grade products. Write clean, readable, and well-tested code that follows existing team conventions and coding standards. Collaborate with product managers, frontend engineers, and QA teams across the full development lifecycle – from PRD brief to production release. Participate in technical design discussions and contribute to technical design documents under guidance from senior engineers. Conduct and participate in code reviews, actively incorporating feedback to improve code quality Test your own work thoroughly before handoff – you will be expected to catch basic issues before QA Communicate clearly with PMs, QA, and peers: provide timely status updates, proactively raise blockers, and ask questions early when requirements are unclear Learn and apply AI-assisted development tools (e.g., Cursor, ChatGPT, Claude) to accelerate your coding, debugging, testing, and documentation workflows Contribute to AI/LLM integration efforts in backend services where applicable, including API integration and output handling Requirements: 1–3 years of backend development experience (Java, Go, or Python preferred) Solid fundamentals: data structures, algorithms, OOP/design patterns, REST API design Working knowledge of relational databases (SQL queries, basic schema design, indexing) Familiarity with version control (Git) and basic CI/CD concepts Able to write clean, readable code and follow existing code conventions General AI literacy – understands core AI/LLM concepts and can evaluate where AI capabilities can be practically applied to improve product features or engineering processes Nice-to-Have Technical Skills Experience with microservices or service-oriented architecture Familiarity with caching (Redis), message queues, or containerization (Docker) Exposure to automated testing frameworks (unit tests, integration tests) Proficient in using AI-assisted development tools (e.g., Cursor, ChatGPT, Claude) to accelerate coding, debugging, testing, and documentation workflows Hands-on experience integrating AI/LLM APIs into backend services (e.g., prompt engineering, API integration, output parsing)",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "38",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 84,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Python, SQL, Git, Docker, REST API",
+      "Belum terlihat: JavaScript, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 21,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Together with our passionate and driven teams, you'll get to develop your skills, build on industry knowledge, and collaborate with global teams in a dynamic space."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Together with our passionate and driven teams, you'll get to develop your skills, build on industry knowledge, and collaborate with global teams in a dynamic space."
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504950787",
+    "title": "Middle Dotnet Developer",
+    "company": "TechTiera Services Indonesia",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504950787",
+    "description": "Education: Bachelor’s (S1) degree with a GPA > 3.00 in IT Major field. Experience: Minimum 3 years of experience in .NET Core. Middle-level (MT) seniority. Proficient in and actively using the C# programming language for development. Familiar with and actively implementing .NET Coding Standards and Object-Oriented Programming (OOP). Experienced in .NET 8/10 (must be explicitly stated in the CV). Proficient in relational databases (SQL Server preferred; PostgreSQL is a plus). Experienced in backend development (Web Services & Web APIs) and system integration. Knowledge of Cloud platforms (Azure and GCP) and DevOps is an added value. Experience with microservices architecture is an added value. Good communication skills in English. Strong willingness to learn and explore new technologies. Comfortable working both in a team and independently. Willing to work from the office (WFO)",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 71,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: SQL, PostgreSQL",
+      "Belum terlihat: JavaScript, Python, Git, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 8,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Education: Bachelor’s (S1) degree with a GPA > 3.00 in IT Major field.",
+      "Experience: Minimum 3 years of experience in .NET Core.",
+      "Proficient in and actively using the C# programming language for development.",
+      "Familiar with and actively implementing .NET Coding Standards and Object-Oriented Programming (OOP).",
+      "Experienced in .NET 8/10 (must be explicitly stated in the CV).",
+      "Proficient in relational databases (SQL Server preferred; PostgreSQL is a plus).",
+      "Experienced in backend development (Web Services & Web APIs) and system integration.",
+      "Knowledge of Cloud platforms (Azure and GCP) and DevOps is an added value."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [
+        "Familiar with and actively implementing .NET Coding Standards and Object-Oriented Programming (OOP).",
+        "Proficient in relational databases (SQL Server preferred; PostgreSQL is a plus)."
+      ],
+      "pengalaman": [
+        "Experience: Minimum 3 years of experience in .NET Core.",
+        "Experienced in .NET 8/10 (must be explicitly stated in the CV).",
+        "Experienced in backend development (Web Services & Web APIs) and system integration.",
+        "Experience with microservices architecture is an added value."
+      ],
+      "pendidikan": [
+        "Education: Bachelor’s (S1) degree with a GPA > 3.00 in IT Major field."
+      ],
+      "umum": [
+        "Proficient in and actively using the C# programming language for development.",
+        "Knowledge of Cloud platforms (Azure and GCP) and DevOps is an added value.",
+        "Good communication skills in English."
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": "Bachelor’s"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504972358",
+    "title": "Junior Machine Learning Engineer",
+    "company": "AXA Mandiri Financial Services",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504972358",
+    "description": "Company Description AXA Mandiri Financial Services is a joint venture between PT Bank Mandiri (Persero) Tbk and AXA, regulated by the Financial Services Authority (OJK) in Indonesia. The company is a market leader in bancassurance and telemarketing distribution, supported by thousands of Financial Advisors and Telesales Officers across more than 1,500 bank branches nationwide. AXA Mandiri combines in-branch, telemarketing, corporate, and digital channels to deliver life insurance products and customer service. The organization has received multiple national awards for brand strength, service excellence, and trusted financial performance, reflecting its commitment to quality and innovation. AXA Mandiri maintains an active presence on major social media platforms and offers accessible customer support by phone and email. Role Description This full-time Junior Machine Learning Engineer role is based in Jakarta, Indonesia and follows a hybrid work model, combining on-site collaboration with flexibility for some work from home. The role involves assisting in the design, development, and deployment of machine learning models to support risk assessment, customer analytics, and operational efficiency. Day-to-day tasks include collecting and preparing datasets, implementing and testing algorithms, tuning model performance, and documenting code and experiments. The Junior Machine Learning Engineer will collaborate with data scientists, software engineers, and business stakeholders to translate business requirements into technical solutions, and support the integration of models into production systems. The role also includes monitoring model performance, helping to maintain scalable ML pipelines, and continuously learning new tools and techniques relevant to insurance and financial services. Qualifications Strong foundation in Computer Science and Algorithms, with the ability to write clean, efficient, and well-documented code. Knowledge of Statistics and Pattern Recognition to analyze data, build predictive models, and validate model performance. Understanding of Neural Networks and modern machine learning techniques, including their practical implementation and evaluation. Experience with programming languages commonly used in machine learning (such as Python or R) and ML libraries or frameworks (such as scikit-learn, TensorFlow, or PyTorch). Familiarity with data processing tools, databases, and version control systems (e.g., SQL, Pandas, Git) is beneficial. Bachelor’s degree in Computer Science, Data Science, Mathematics, Engineering, or a related field; equivalent practical experience is also considered. Ability to work in cross-functional teams, communicate technical concepts clearly, and adapt to a fast-paced financial services environment. Interest in insurance, banking, or financial services analytics and willingness to learn domain-specific requirements and regulations.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "200",
+    "sumber": "linkedin",
+    "mode_kerja": "Hybrid",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 78,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Python, SQL, Git",
+      "Belum terlihat: JavaScript, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 15,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Day-to-day tasks include collecting and preparing datasets, implementing and testing algorithms, tuning model performance, and documenting code and experiments.",
+      "Qualifications Strong foundation in Computer Science and Algorithms, with the ability to write clean, efficient, and well-documented code.",
+      "Knowledge of Statistics and Pattern Recognition to analyze data, build predictive models, and validate model performance.",
+      "Understanding of Neural Networks and modern machine learning techniques, including their practical implementation and evaluation.",
+      "Experience with programming languages commonly used in machine learning (such as Python or R) and ML libraries or frameworks (such as scikit-learn, TensorFlow, or PyTorch).",
+      "Familiarity with data processing tools, databases, and version control systems (e.g., SQL, Pandas, Git) is beneficial.",
+      "Bachelor’s degree in Computer Science, Data Science, Mathematics, Engineering, or a related field; equivalent practical experience is also considered.",
+      "Ability to work in cross-functional teams, communicate technical concepts clearly, and adapt to a fast-paced financial services environment."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Qualifications Strong foundation in Computer Science and Algorithms, with the ability to write clean, efficient, and well-documented code."
+      ],
+      "nice": [
+        "Familiarity with data processing tools, databases, and version control systems (e.g., SQL, Pandas, Git) is beneficial."
+      ],
+      "pengalaman": [
+        "Experience with programming languages commonly used in machine learning (such as Python or R) and ML libraries or frameworks (such as scikit-learn, TensorFlow, or PyTorch)."
+      ],
+      "pendidikan": [
+        "Bachelor’s degree in Computer Science, Data Science, Mathematics, Engineering, or a related field; equivalent practical experience is also considered."
+      ],
+      "umum": [
+        "Day-to-day tasks include collecting and preparing datasets, implementing and testing algorithms, tuning model performance, and documenting code and experiments.",
+        "Knowledge of Statistics and Pattern Recognition to analyze data, build predictive models, and validate model performance.",
+        "Understanding of Neural Networks and modern machine learning techniques, including their practical implementation and evaluation.",
+        "Ability to work in cross-functional teams, communicate technical concepts clearly, and adapt to a fast-paced financial services environment.",
+        "Interest in insurance, banking, or financial services analytics and willingness to learn domain-specific requirements and regulations."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": "Bachelor’s degree in Computer Science"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504985223",
+    "title": "Java Software Engineer",
+    "company": "Indocyber Global Teknologi, PT",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504985223",
+    "description": "Placement: at one of our clients at Jakarta Area (Banking Industry) Working System: Full WFO Employment Contract: PKWT/Contract Qualifications & Requirements: Bachelor's Degree (S1) is a must Has more than 2 years of professional experience using Java Springboot Backend Development: Java, Spring Boot Has experience in Frontend Development: ReactJS/VueJS Database & APIs: Oracle SQL/PosgreSQL/MySQL. Tools: Git version control.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 76,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: SQL, Git, React",
+      "Belum terlihat: JavaScript, Python, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 13,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Placement: at one of our clients at Jakarta Area (Banking Industry) Working System: Full WFO Employment Contract: PKWT/Contract Qualifications & Requirements: Bachelor's Degree (S1"
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [
+        "Placement: at one of our clients at Jakarta Area (Banking Industry) Working System: Full WFO Employment Contract: PKWT/Contract Qualifications & Requirements: Bachelor's Degree (S1"
+      ],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": "Bachelor's Degree"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504964748",
+    "title": "AI Engineer",
+    "company": "AXA Mandiri Financial Services",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504964748",
+    "description": "Company Description PT AXA Mandiri Financial Services (AXA Mandiri) is a joint venture between PT Bank Mandiri (Persero) Tbk and AXA, operating under the supervision of the Financial Services Authority (OJK) in Indonesia. The company is a market leader in bancassurance and telemarketing distribution channels, supported by more than 2,300 Financial Advisors in over 1,300 Bank Mandiri branches and 200 Bank Syariah Mandiri branches, as well as more than 500 Telesales Officers nationwide. AXA Mandiri combines in-branch, telemarketing, corporate, and digital channels to deliver insurance solutions and after-sales services to customers. The organization has received multiple industry awards for brand strength, service excellence, and trusted performance, reflecting its commitment to quality and customer satisfaction. AXA Mandiri continues to strengthen its digital presence and customer engagement through various social media platforms and online services. Role Description The AI Engineer role at AXA Mandiri Financial Services is a full-time hybrid position based in Jakarta, Indonesia, with the flexibility to work from home for part of the week. The AI Engineer will design, develop, and deploy AI and machine learning solutions that support business operations, enhance customer experience, and optimize decision-making across bancassurance and telemarketing channels. Day-to-day responsibilities include building and training models, implementing pattern recognition and natural language processing techniques, integrating AI components into existing software systems, and collaborating with cross-functional teams such as IT, data analytics, and business stakeholders. The role also involves evaluating new AI technologies, ensuring model performance and reliability, maintaining documentation, and adhering to data privacy and regulatory requirements. The AI Engineer will contribute to continuous improvement by monitoring system performance, refining algorithms, and proposing innovative AI-driven solutions. Qualifications Strong foundation in Computer Science and Software Development, including experience with programming languages commonly used in AI (e.g., Python, Java, or similar). Proficiency in LLM Framework such as LangChain, RAGs, embedding, and MCP. Have experience implementing Gemini, OpenAI, CoPilot, or Claude API. Hands-on experience with Natural Language Processing (NLP), especially in applications such as chatbots, text analytics, or customer interaction systems. Knowledge of ML frameworks, libraries, and tools (e.g., Scikit-learn, ) and familiarity with data processing pipelines. Bachelor’s or Master’s degree in Computer Science, Data Science, Engineering, or a related field, or equivalent practical experience. Ability to work effectively in a hybrid environment, collaborate with multidisciplinary teams, and communicate technical concepts to non-technical stakeholders. Experience in financial services, insurance, or banking environments is an advantage.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "185",
+    "sumber": "linkedin",
+    "mode_kerja": "Hybrid",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 73,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Python, Git",
+      "Belum terlihat: JavaScript, SQL, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 10,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "The role also involves evaluating new AI technologies, ensuring model performance and reliability, maintaining documentation, and adhering to data privacy and regulatory requirements.",
+      "Qualifications Strong foundation in Computer Science and Software Development, including experience with programming languages commonly used in AI (e.g., Python, Java, or similar).",
+      "Have experience implementing Gemini, OpenAI, CoPilot, or Claude API.",
+      "Hands-on experience with Natural Language Processing (NLP), especially in applications such as chatbots, text analytics, or customer interaction systems.",
+      "Knowledge of ML frameworks, libraries, and tools (e.g., Scikit-learn, ) and familiarity with data processing pipelines.",
+      "Bachelor’s or Master’s degree in Computer Science, Data Science, Engineering, or a related field, or equivalent practical experience.",
+      "Ability to work effectively in a hybrid environment, collaborate with multidisciplinary teams, and communicate technical concepts to non-technical stakeholders.",
+      "Experience in financial services, insurance, or banking environments is an advantage."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [
+        "Knowledge of ML frameworks, libraries, and tools (e.g., Scikit-learn, ) and familiarity with data processing pipelines."
+      ],
+      "pengalaman": [
+        "Qualifications Strong foundation in Computer Science and Software Development, including experience with programming languages commonly used in AI (e.g., Python, Java, or similar).",
+        "Have experience implementing Gemini, OpenAI, CoPilot, or Claude API.",
+        "Hands-on experience with Natural Language Processing (NLP), especially in applications such as chatbots, text analytics, or customer interaction systems.",
+        "Experience in financial services, insurance, or banking environments is an advantage."
+      ],
+      "pendidikan": [
+        "Bachelor’s or Master’s degree in Computer Science, Data Science, Engineering, or a related field, or equivalent practical experience."
+      ],
+      "umum": [
+        "The role also involves evaluating new AI technologies, ensuring model performance and reliability, maintaining documentation, and adhering to data privacy and regulatory requirements.",
+        "Ability to work effectively in a hybrid environment, collaborate with multidisciplinary teams, and communicate technical concepts to non-technical stakeholders."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": "Bachelor’s"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4497694545",
+    "title": "AI /GEN AI Ops (AI Application Support)",
+    "company": "Thales",
+    "location": "Gambir, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4497694545",
+    "description": "Location: Jakarta, Indonesia Thales is a global technology leader trusted by governments, institutions, and enterprises to tackle their most demanding challenges. From quantum applications and artificial intelligence to cybersecurity and 6G innovation, our solutions empower critical decisions rooted in human intelligence. Operating at the forefront of aerospace and space, cybersecurity and digital identity, we’re driven by a mission to build a future we can all trust. Thales has been present in the Republic of Indonesia for 45 years in the defence, aerospace and space domains, delivering a wide range of civil and defence solutions that highlight our strong commitment to working with the Indonesian government and local stakeholders. In recent years, our innovative solutions in air traffic management systems and telecom satellites have further strengthened our presence in the country alongside our digital portfolio of solutions such as biometrics, data protection and cybersecurity now serving the needs of diverse customers in civil sectors. As a member of the Cloud Center of Excellence (CCoE), part of the AI/GEN AI tribe we are looking for an IA/GEN IA Engineer profile to join our local team in Jakarta, functionally integrated to squads based in France. The ideal candidate will be responsible for ensure the 24/6 availability of 2 services : LLMaaS solution and Thales AI Companion platforms. The profile will also actively to contribute to technical evolution (improvements, new model deployments). This role is critical for internal/external operations, focusing on reliability, performance, and security. Due to the 24/6 availability requirements, the position will follow a day and night shift rotation model . Roles & Responsibilities 24/6 Applicative Support (L1 to L3): Reactive support : incident management, request management, performance tunning.. Proactive support: patching, upgrade, Continuous improvement… Monitoring with observability tools (Prometheus, Grafana, Loki, Tempo). Troubleshoot end-to-end user AI requests from AI harness (ex : chatbot, or coding assistants to models and GPUs) Daily activities : Manage / configure AI models (vLLM, KServe, Knative) Manage store management activities (handle large model files using S3/shared volumes) Manage access control / Gateway configuration Manage micro services configuration and integration Evolution / Development – propose and realize improvements based on: User feedback Performance bottlenecks Contribute to solutions performance & health with Site Reliability Engineering (SRE) approach Stay updated on LLM trends (e.g., quantization, LoRA fine-tuning). Deployment Implement GitOps with Argo CD for automated, auditable deployments. Write and adapt Helm charts and Customize configurations for application installations. Collaborate via Git and GitLab (code reviews, merge requests, CI/CD pipelines). Contribute to the Service by continuously improving the documentation, practices and solutions (knowledge base management, AI skills & Agents for service excellence…) Contribute to the definition of the operational roadmap and identify opportunities for further optimization Communicate on Indonesia Delivery Center successes. Qualification, Certification & Educational Requirements Degree in computer science, engineering, or a related field Proven experience (minimum 3 years) in similar job Proficiency in relevant programming languages (Python, Go, Rust interest could be a plus) and development tools, with a focus on integration solutions and capabilities Experience / Knowledge on these technologies : Orchestration: Kubernetes, Helm, GitOps, CKA certification is a plus Model Deployment: vLLM, KServe knowledge is a plus Storage: S3, shared volumes (Ceph, NFS). Gateways: Envoy AI Gateway, LiteLLM (access control, quotas). Monitoring: Prometheus, Grafana, load testing (Locust, k6). Security: Guardrails, OWASP LLM (prompt injection protection). Proven SRE methodology is a key differentiator Ability to collaborate effectively with distributed and multicultural teams. Based on the nature of the work, proficiency in English will be a mandatory, proficiency in French will be a plus. At Thales, we’re committed to fostering a workplace where respect, trust, collaboration, and passion drive everything we do. Here, you’ll feel empowered to bring your best self, thrive in a supportive culture, and love the work you do. Join us, and be part of a team reimagining technology to create solutions that truly make a difference – for a safer, greener, and more inclusive world.",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Full-time",
+    "applicants": "152",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Gambir, Jakarta, Indonesia",
+      "Skill cocok: Python, Git, React",
+      "Belum terlihat: JavaScript, SQL, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 13,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "The ideal candidate will be responsible for ensure the 24/6 availability of 2 services : LLMaaS solution and Thales AI Companion platforms.",
+      "This role is critical for internal/external operations, focusing on reliability, performance, and security.",
+      "Due to the 24/6 availability requirements, the position will follow a day and night shift rotation model .",
+      "Proactive support: patching, upgrade, Continuous improvement… Monitoring with observability tools (Prometheus, Grafana, Loki, Tempo).",
+      "Monitoring: Prometheus, Grafana, load testing (Locust, k6).",
+      "Proven SRE methodology is a key differentiator Ability to collaborate effectively with distributed and multicultural teams."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "The ideal candidate will be responsible for ensure the 24/6 availability of 2 services : LLMaaS solution and Thales AI Companion platforms.",
+        "This role is critical for internal/external operations, focusing on reliability, performance, and security.",
+        "Due to the 24/6 availability requirements, the position will follow a day and night shift rotation model .",
+        "Proactive support: patching, upgrade, Continuous improvement… Monitoring with observability tools (Prometheus, Grafana, Loki, Tempo).",
+        "Monitoring: Prometheus, Grafana, load testing (Locust, k6).",
+        "Proven SRE methodology is a key differentiator Ability to collaborate effectively with distributed and multicultural teams."
+      ],
+      "pengalaman_tahun": "min 45",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504930207",
+    "title": "Frontend Engineer Intern",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Yogyakarta, Yogyakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504930207",
+    "description": "Responsibilities Assist in developing and maintaining frontend features using Next.js, React, and TypeScript. Translate Figma designs and product requirements into functional user interfaces. Build responsive and consistent interfaces across different screen sizes and devices. Integrate frontend applications with REST APIs. Implement proper handling for loading, success, empty, and error states. Assist in debugging and resolving frontend issues and bugs. Write clean, reusable, and maintainable frontend code. Create and maintain automated End-to-End (E2E) tests for developed features. Ensure critical user flows are covered by automated E2E testing. Use Git for version control and collaborate effectively within the Engineering team. Collaborate with Backend Engineers, UI/UX Designers, Product Managers, and QA Engineers throughout the development lifecycle. Participate in code reviews, testing, debugging, and release processes. Learn and apply frontend engineering and testing best practices with guidance from the Engineering team. Requirements Final-year student or fresh graduate in Computer Science, Informatics, Information Systems, Software Engineering, or a related field. Good understanding of HTML, CSS, and JavaScript fundamentals. Basic understanding of TypeScript. Basic understanding of React.js and Next.js. Understanding of component-based frontend development. Understanding of responsive web design principles. Basic understanding of REST APIs and API integration. Familiarity with Git and GitHub. Basic understanding of software testing concepts. Willingness to learn and implement automated End-to-End (E2E) testing. Basic problem-solving and debugging skills. Ability to work collaboratively within a team. Strong willingness to learn and openness to feedback.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Internship",
+    "applicants": "31",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 92,
+    "_reasons": [
+      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: JavaScript, Git, HTML, CSS, React, REST API",
+      "Belum terlihat: Python, SQL"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 29,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Translate Figma designs and product requirements into functional user interfaces.",
+      "Ensure critical user flows are covered by automated E2E testing.",
+      "Participate in code reviews, testing, debugging, and release processes.",
+      "Learn and apply frontend engineering and testing best practices with guidance from the Engineering team.",
+      "Requirements Final-year student or fresh graduate in Computer Science, Informatics, Information Systems, Software Engineering, or a related field.",
+      "Good understanding of HTML, CSS, and JavaScript fundamentals.",
+      "Basic understanding of TypeScript.",
+      "Basic understanding of React.js and Next.js."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [
+        "Familiarity with Git and GitHub."
+      ],
+      "pengalaman": [
+        "Requirements Final-year student or fresh graduate in Computer Science, Informatics, Information Systems, Software Engineering, or a related field."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "Translate Figma designs and product requirements into functional user interfaces.",
+        "Ensure critical user flows are covered by automated E2E testing.",
+        "Participate in code reviews, testing, debugging, and release processes.",
+        "Learn and apply frontend engineering and testing best practices with guidance from the Engineering team.",
+        "Good understanding of HTML, CSS, and JavaScript fundamentals.",
+        "Basic understanding of TypeScript.",
+        "Basic understanding of React.js and Next.js.",
+        "Understanding of component-based frontend development.",
+        "Understanding of responsive web design principles.",
+        "Basic understanding of REST APIs and API integration.",
+        "Basic understanding of software testing concepts.",
+        "Willingness to learn and implement automated End-to-End (E2E) testing.",
+        "Basic problem-solving and debugging skills.",
+        "Ability to work collaboratively within a team."
+      ],
+      "pengalaman_tahun": "0",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504955505",
+    "title": "AI Software Engineer",
+    "company": "CloudMile",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504955505",
+    "description": "Location: Indonesia Employment type: Contract About CloudMile CloudMile is an AI and data solutions provider operating across Asia. We help enterprises adopt cloud, data, and AI technologies. We also build applications for customers and our own teams, including conversational assistants, analytics platforms, and tools that automate business workflows. The Role As an AI Software Engineer, you’ll build full-stack web applications that bring AI into everyday business workflows. You’ll own features end to end, from the interface users interact with to the APIs, databases, and AI services behind it. You’ll work closely with product, design, AI engineering, and cloud engineering teams to take requirements through to production. This role is a good fit for an experienced full-stack engineer who enjoys designing applications, writing production code, and integrating AI into products people use. Key Responsibilities Full-stack development Build responsive user interfaces with React, Next.js, and TypeScript. Design and develop backend APIs and services in Python using FastAPI or Flask. Implement authentication and authorisation, design data models for relational and NoSQL databases, and integrate applications with enterprise systems and external APIs. AI integration Integrate AI models, vector databases, and agent frameworks into web applications. Build retrieval-augmented generation (RAG) workflows that use embeddings to retrieve relevant information and ground model responses. Connect conversational agents to tools and backend services to automate tasks. Use managed AI services such as Vertex AI on Google Cloud or Amazon Bedrock on AWS. Engineering and delivery Work with product managers, designers, and engineers to turn business requirements into technical tasks and deliver features through to release. Write maintainable code and automated tests that cover critical user journeys and API behaviour. Contribute to sprint planning, code reviews, and retrospectives. Reliability, performance, and security Apply secure coding practices to protect application data and control access to APIs and services. Use logging and monitoring to investigate failures, identify bottlenecks, and improve application reliability and response times. Required Qualifications Bachelor’s or master’s degree in computer science or a related engineering discipline. At least five years of professional full-stack development experience. Strong frontend development skills in JavaScript or TypeScript, with hands-on experience using React and Next.js. Strong backend development skills in Python or another language, with the ability to work in a Python codebase using FastAPI or Flask. Solid understanding of web application architecture, REST API design, and data modelling. Experience with databases such as PostgreSQL, MySQL, or MongoDB. Experience integrating applications with services on Google Cloud, AWS, or Azure. Familiarity with AI model APIs or experience building AI-powered features. Ability to troubleshoot problems independently and collaborate across engineering and product teams. Preferred Qualifications Hands-on experience with AI agents, RAG pipelines, vector databases, agent frameworks, or generative AI applications. Familiarity with WebSockets, WebRTC, or other technologies for real-time communication. Working knowledge of continuous integration and continuous delivery (CI/CD) pipelines and DevOps practices. Experience building multi-tenant SaaS platforms or enterprise applications. Why Join CloudMile? Build for enterprise users across Asia. Help customers and internal teams find information, analyse data, and automate recurring tasks. Own features from design to production. Shape the user experience, backend architecture, and AI integration, then see how your engineering decisions perform in practice. Help shape how CloudMile builds AI applications. Work alongside AI and cloud engineers on technical decisions that influence our products and internal tools.",
+    "seniorityLevel": "Associate",
+    "employmentType": "Contract",
+    "applicants": "191",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 82,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Skill cocok: JavaScript, Python, SQL, React, PostgreSQL, REST API",
+      "Belum terlihat: Git, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 27,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "You’ll work closely with product, design, AI engineering, and cloud engineering teams to take requirements through to production.",
+      "This role is a good fit for an experienced full-stack engineer who enjoys designing applications, writing production code, and integrating AI into products people use.",
+      "Engineering and delivery Work with product managers, designers, and engineers to turn business requirements into technical tasks and deliver features through to release.",
+      "Reliability, performance, and security Apply secure coding practices to protect application data and control access to APIs and services.",
+      "Use logging and monitoring to investigate failures, identify bottlenecks, and improve application reliability and response times.",
+      "Required Qualifications Bachelor’s or master’s degree in computer science or a related engineering discipline.",
+      "At least five years of professional full-stack development experience.",
+      "Strong frontend development skills in JavaScript or TypeScript, with hands-on experience using React and Next.js."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Strong backend development skills in Python or another language, with the ability to work in a Python codebase using FastAPI or Flask.",
+        "Solid understanding of web application architecture, REST API design, and data modelling."
+      ],
+      "nice": [
+        "Familiarity with WebSockets, WebRTC, or other technologies for real-time communication."
+      ],
+      "pengalaman": [
+        "This role is a good fit for an experienced full-stack engineer who enjoys designing applications, writing production code, and integrating AI into products people use.",
+        "At least five years of professional full-stack development experience.",
+        "Strong frontend development skills in JavaScript or TypeScript, with hands-on experience using React and Next.js.",
+        "Experience with databases such as PostgreSQL, MySQL, or MongoDB.",
+        "Experience integrating applications with services on Google Cloud, AWS, or Azure.",
+        "Familiarity with AI model APIs or experience building AI-powered features.",
+        "Preferred Qualifications Hands-on experience with AI agents, RAG pipelines, vector databases, agent frameworks, or generative AI applications.",
+        "Experience building multi-tenant SaaS platforms or enterprise applications.",
+        "Shape the user experience, backend architecture, and AI integration, then see how your engineering decisions perform in practice."
+      ],
+      "pendidikan": [
+        "Required Qualifications Bachelor’s or master’s degree in computer science or a related engineering discipline."
+      ],
+      "umum": [
+        "You’ll work closely with product, design, AI engineering, and cloud engineering teams to take requirements through to production.",
+        "Engineering and delivery Work with product managers, designers, and engineers to turn business requirements into technical tasks and deliver features through to release.",
+        "Reliability, performance, and security Apply secure coding practices to protect application data and control access to APIs and services.",
+        "Use logging and monitoring to investigate failures, identify bottlenecks, and improve application reliability and response times.",
+        "Ability to troubleshoot problems independently and collaborate across engineering and product teams.",
+        "Working knowledge of continuous integration and continuous delivery (CI/CD) pipelines and DevOps practices."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": "Bachelor’s"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4506147304",
+    "title": "AI Solutions Engineer (Marketplace) - Sea Labs",
+    "company": "Sea",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4506147304",
+    "description": "About the Team: The Engineering and Technology team is at the core of the Shopee platform development. The team is made up of a group of passionate engineers from all over the world, striving to build the best systems with the most suitable technologies. Our engineers do not merely solve problems at hand; We build foundations for a long-lasting future. We don't limit ourselves on what we can or can't do; we take matters into our own hands even if it means drilling down to the bottom layer of the computing platform. Shopee's hyper-growing business scale has transformed most \"innocent\" problems into huge technical challenges, and there is no better place to experience it first-hand if you love technologies as much as we do. About Team The AI Solutions team builds and pioneers the future of AI-driven automation at Sea. We are the developers of Smart (Sea Multi-Agent Realization Platform) - the company's flagship AI agents platform that enables teams across the company to automate their workflows using large language model (LLM) agents. But Smart is just the beginning. Our team is also spearheading a wide range of AI initiatives, especially within the engineering infrastructure domain, from internal developer tooling to intelligent operations. We believe that the future of infrastructure lies in intelligent automation, and we’re committed to building it from the ground up. We thrive in a fast-paced, sharing-first culture, with a strong emphasis on learning, creativity, and experimentation. We work hard and play hard, explore ideas on the cutting edge, and aim to pioneer bold, practical solutions to complex real-world problems. If you want to shape how AI changes engineering at scale - this is the place. Job Description: Design and develop the Smart platform and other AI systems, covering all essential agent platform components - agent runtimes, toolchains, memory, orchestration, logging, planning, and sandboxing. Collaborate with teams across departments - both tech and non-tech - to land and scale real-world AI use cases. Drive internal agent adoption in engineering infra by replacing traditional operations with intelligent agent workflows. Work on platform reliability and observability to ensure our systems are performant, debuggable, and production-ready. Support operations and development work in a healthy balance - you’ll gain experience in shipping features and running real services. Manage and operate supporting infrastructure, including vector stores, retrieval systems (RAG), and middleware components. Continuously experiment, learn, and bring in the latest advancements from the AI/agent ecosystem into production. Continuously optimize system performance through tuning, profiling, and root-cause analysis. Design and develop an automated technical operations platform to reduce manual work and improve reliability. Drive capacity and resource management, ensuring systems scale efficiently under varying workloads. Plan and execute stress tests and load tests to identify bottlenecks, improve throughput, and eliminate redundancy. Improve system reliability, availability, and observability through better monitoring, logging, alerting, and incident response practices. Troubleshoot complex production issues across application, middleware, and infrastructure layers. Requirements: Bachelor’s degree or higher in Computer Science, Engineering, or a related field. 2+ years of relevant experience in software development - or fresh graduates with strong fundamentals and hunger to learn. Strong programming skills in Python (primary) - familiarity with Golang is a plus. Solid CS fundamentals - algorithms, data structures, networking, systems, and architecture. Backend experience designing cloud-ready services using databases, queues, caching, etc. Familiarity with modern AI agent frameworks like LangChain, LangGraph, or strong interest in learning them. Strong problem-solving mindset and ability to navigate ambiguity with curiosity and creativity. Willingness to work full stack - we prioritize backend but value well-rounded engineers. General understanding of distributed systems and cloud-native principles (e.g. the twelve-factor app), including how services are deployed, scaled, and load-balanced in a containerized environment. Passion for building AI systems that people actually use. Skills below are optional but preferred: Experience building AI-powered platforms, assistants, or automation tools. Familiarity with agent patterns like ReAct (Reasoning and Action), tool chaining, or multi-agent orchestration. Knowledge of RAG systems, vector databases, or prompt tuning. Prior experience in developer tools, internal platforms, or large-scale systems. Exposure to observability, debugging, incident workflows, or service reliability.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "46",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 71,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Python, React",
+      "Belum terlihat: JavaScript, SQL, Git, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 8,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Work on platform reliability and observability to ensure our systems are performant, debuggable, and production-ready.",
+      "Support operations and development work in a healthy balance - you’ll gain experience in shipping features and running real services.",
+      "Design and develop an automated technical operations platform to reduce manual work and improve reliability.",
+      "Improve system reliability, availability, and observability through better monitoring, logging, alerting, and incident response practices.",
+      "Requirements: Bachelor’s degree or higher in Computer Science, Engineering, or a related field.",
+      "2+ years of relevant experience in software development - or fresh graduates with strong fundamentals and hunger to learn.",
+      "Strong programming skills in Python (primary) - familiarity with Golang is a plus.",
+      "Backend experience designing cloud-ready services using databases, queues, caching, etc."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Strong problem-solving mindset and ability to navigate ambiguity with curiosity and creativity."
+      ],
+      "nice": [
+        "Strong programming skills in Python (primary) - familiarity with Golang is a plus.",
+        "Familiarity with modern AI agent frameworks like LangChain, LangGraph, or strong interest in learning them.",
+        "Familiarity with agent patterns like ReAct (Reasoning and Action), tool chaining, or multi-agent orchestration."
+      ],
+      "pengalaman": [
+        "Support operations and development work in a healthy balance - you’ll gain experience in shipping features and running real services.",
+        "2+ years of relevant experience in software development - or fresh graduates with strong fundamentals and hunger to learn.",
+        "Backend experience designing cloud-ready services using databases, queues, caching, etc.",
+        "Skills below are optional but preferred: Experience building AI-powered platforms, assistants, or automation tools.",
+        "Prior experience in developer tools, internal platforms, or large-scale systems."
+      ],
+      "pendidikan": [
+        "Requirements: Bachelor’s degree or higher in Computer Science, Engineering, or a related field."
+      ],
+      "umum": [
+        "Work on platform reliability and observability to ensure our systems are performant, debuggable, and production-ready.",
+        "Design and develop an automated technical operations platform to reduce manual work and improve reliability.",
+        "Improve system reliability, availability, and observability through better monitoring, logging, alerting, and incident response practices.",
+        "General understanding of distributed systems and cloud-native principles (e.g.",
+        "Knowledge of RAG systems, vector databases, or prompt tuning.",
+        "Exposure to observability, debugging, incident workflows, or service reliability."
+      ],
+      "pengalaman_tahun": "0",
+      "pendidikan_min": "Bachelor’s degree"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4477373807",
+    "title": "CRM Stockbit",
+    "company": "Bibit.id",
+    "location": "Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4477373807",
+    "description": "We are looking for a CRM to join our marketing team at Stockbit. You will manage and analyze customer data to drive customer engagement, retention, and revenue growth, working closely with the marketing, product, and data teams to optimize and personalize customer communications across our CRM channels. In this role we especially value people who are fluent with AI. We want someone who uses AI tools to work faster and smarter every day, and who can go further by building automation and AI agents within CRM functions — to scale segmentation, personalization, and campaign execution beyond what manual work allows. If you are passionate about data analysis, customer behavior, AI-driven automation, and driving results, we would love to have you on our team. Key Responsibilities Collect and analyze customer data from various sources to gain insights into customer behavior and preferences. Develop and maintain customer segmentation models to optimize targeted marketing campaigns. Create and execute A/B tests to measure the effectiveness of different CRM strategies and tactics. Monitor and report on key performance metrics related to customer engagement, retention, and revenue growth. Collaborate with cross-functional teams to develop and implement CRM strategies that align with business goals. Deliver timely, important updates to traders — making sure traders always hear market-moving news as soon as possible through the right CRM channels. Leverage AI tools to accelerate analysis, reporting, and the personalization of customer communications. Design and build automation and AI agents within CRM functions — automating segmentation, campaign workflows, and triggered journeys — to scale impact and free up time for higher-value work. Requirements A genuine interest in the stock market, and someone who is personally active in it — you invest or trade yourself and follow the market closely. Strong understanding of market conditions, and the habit of actively reading news and events that impact the market. Understanding of traders' needs and behavior, so CRM strategies truly resonate with our users. Bachelor's degree in business, finance, accounting, or other related fields. Fresh graduates are welcome. Experience in a fast-paced industry. Ability to consistently produce quality output and meet tight deadlines in a high-pressure, agile working environment. Strong analytical skills, data-driven, and delighted with statistical analysis and figures. Experience in project management and data analysis. Understanding of the Customer Journey Experience. Good communication and collaboration skills. A meticulous and detailed person with strong organizational skills. Self-driven and a team player. Take ownership of problems. Comfortable using AI tools in daily work to boost productivity and the quality of analysis. Experience In Any Of These Specializations Is a Plus Building automation or AI agents within CRM functions (strong plus). CRM Tools Google Analytics HTML & CSS Microsoft Excel",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Full-time",
+    "applicants": "200",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 65,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
+      "Skill cocok: HTML, CSS",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 10,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Requirements A genuine interest in the stock market, and someone who is personally active in it — you invest or trade yourself and follow the market closely.",
+      "Strong understanding of market conditions, and the habit of actively reading news and events that impact the market.",
+      "Understanding of traders' needs and behavior, so CRM strategies truly resonate with our users.",
+      "Bachelor's degree in business, finance, accounting, or other related fields.",
+      "Experience in a fast-paced industry.",
+      "Ability to consistently produce quality output and meet tight deadlines in a high-pressure, agile working environment.",
+      "Strong analytical skills, data-driven, and delighted with statistical analysis and figures.",
+      "Experience in project management and data analysis."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Strong understanding of market conditions, and the habit of actively reading news and events that impact the market.",
+        "Strong analytical skills, data-driven, and delighted with statistical analysis and figures.",
+        "A meticulous and detailed person with strong organizational skills."
+      ],
+      "nice": [],
+      "pengalaman": [
+        "Experience in a fast-paced industry.",
+        "Experience in project management and data analysis.",
+        "Understanding of the Customer Journey Experience.",
+        "Experience In Any Of These Specializations Is a Plus Building automation or AI agents within CRM functions (strong plus)."
+      ],
+      "pendidikan": [
+        "Bachelor's degree in business, finance, accounting, or other related fields."
+      ],
+      "umum": [
+        "Requirements A genuine interest in the stock market, and someone who is personally active in it — you invest or trade yourself and follow the market closely.",
+        "Understanding of traders' needs and behavior, so CRM strategies truly resonate with our users.",
+        "Ability to consistently produce quality output and meet tight deadlines in a high-pressure, agile working environment.",
+        "Good communication and collaboration skills."
+      ],
+      "pengalaman_tahun": "0",
+      "pendidikan_min": "Bachelor's degree in business"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4471322820",
+    "title": "Brand E-Commerce Operations",
+    "company": "ParagonCorp",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4471322820",
+    "description": "Job Description Execute strategic initiatives for each brand's product launches and campaigns, ensuring alignment with brand objectives Execute strategic plans for new product launches and campaigns in line with agreed strategies Collaborate and coordinate with the Affiliate team on recruitment, management, performance monitoring, and loyalty programs for each affiliate type Collaborate and coordinate with the Shoppertainment team to align live streaming activities with brand strategy Work with the media commerce team to implement onsite advertising effectively Partner with the Perfect Store team, brands, and agencies to enhance store visuals, naming, and product descriptions Collaborate and coordinate with Parama to ensure smooth store operations Track and report on new launches and campaign performance Conduct weekly competitor activity analysis Requirements Minimum Bachelor's degree in Business, Marketing, Communication, or a related field Minimum 1–3 years of experience in e-commerce, brand operations, or digital marketing Strong coordination and collaboration skills to work effectively with cross-functional teams Familiarity with affiliate programs, shoppertainment (live streaming), and media commerce activities Basic understanding of e-commerce operations, including store management and performance tracking Analytical skills to monitor campaign results and conduct competitor analysis Attention to detail and organizational skills to manage multiple tasks simultaneously Proactive, results-oriented, and adaptable in a fast-paced environment",
+    "seniorityLevel": "Associate",
+    "employmentType": "Full-time",
+    "applicants": "200",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": "Bachelor's degree in Business"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4504960711",
+    "title": "Credit Analyst - English Speaker",
+    "company": "Nityo Infotech Indonesia",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4504960711",
+    "description": "Credit Analyst - English Speaker Location: Mega Kuningan, South Jakarta - Full WFO Department: Credit Risk Management Reports To: Credit Risk Manager Key Responsibilities: 1. Credit Assessment & Risk Management Analyze credit bureau reports, bank statements, and KYC documents to evaluate applicants' creditworthiness, financial health, and compliance with regulatory standards. Conduct in-depth financial analysis and risk assessments for loan applications. Evaluate loan applications and make informed credit decisions within the company's risk appetite. Identify potential risks and recommend mitigation strategies to minimize defaults. 2. Loan Settlement Before initiating settlement, assess the borrower's repayment capacity to ensure the total settlement amount is feasible Handle settlements for all current obligations of the borrower Obtain proof of all settlements from the customer to confirm successful loan closures. Assist customers in setting up standing order/direct debit for smooth repayment of consolidated loans. Work with internal credit risk and legal teams to ensure faster disbursement of the refinanced loan Ensure compliance with regulatory guidelines and company credit policies 3. Customer Assistance & Support: Guide borrowers through the loan settlement process, explaining terms and obligations Address borrower concerns, resolve disputes, and provide financial counseling where necessary Ensure borrowers understand the impact of settlements on their credit profile 4. Data Analysis and Reporting: Track and analyze performance, default trends and prepare regular reports on settlements outcomes Use Excel and CRM tools to manage and analyze large datasets on risk assessment and loan settlements Provide data-driven insights to improve credit analysis and mediation strategies leading to improved success rates 5. Cross-Functional Collaboration: Coordinate with credit risk, customer service and legal teams to optimize risk assessment and mediation strategies Work closely with external lenders and financial institutions to ensure smooth loan closure Communicate settlement terms and progress effectively with all stakeholders Qualifications: Education: Minimum Bachelor's degree in related fields. Minimum 2 years of experience in Credit Analysis. Proficient in Bahasa and English (Mandatory). Strong problem-solving and decision-making abilities. Proficiency in MS Office Suite, particularly Excel, CRM tools, and financial analysis software.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 63,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 0,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Minimum 2 years of experience in Credit Analysis.",
+      "Proficient in Bahasa and English (Mandatory)."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Proficient in Bahasa and English (Mandatory)."
+      ],
+      "nice": [],
+      "pengalaman": [
+        "Minimum 2 years of experience in Credit Analysis."
+      ],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": "Bachelor's degree in related fields"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4506152209",
+    "title": "QA Engineer (ShopeePay) - Sea Labs",
+    "company": "Sea",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4506152209",
+    "description": "About the Team: About Sea Labs Indonesia Sea Labs is at the core of the Sea platforms development, supporting diverse business lines from e-commerce, supply chain, games, payment and finance, among many others. The strong growth and unique positioning of Sea's e-commerce business, Shopee, spurred the launch of Sea Labs Indonesia. Since its inception, the group of passionate engineers have charted the course to drive the best experience for our users in Indonesia, many of which solutions are even adapted to other markets in the region. Sea's hyper-growing business scale has transformed most \"innocent\" problems into huge technical challenges, and there is no better place to experience world-class projects first-hand if you love technologies as much as we do. Together with our passionate and driven teams, you'll get to develop your skills, build on industry knowledge and collaborate with global teams in a dynamic space. Browse our Sea Labs Indonesia team openings to see how you can make an impact with us. About The Team Our R&D team works across Indonesia, Singapore, and China. We provide secure and reliable financial products and payment services for millions of merchants and users across Southeast Asia, Latin America, and other markets. Our systems support e-commerce, food delivery, digital payments, and a wide range of financial services. Together, we aim to reach the forefront of cashless payment technology by providing a more accessible, secure and reliable payment network that empowers individuals as well as micro, small and medium enterprises around the globe. About The Role As a Quality Assurance (QA) Engineer, you will work with some of the most talented minds in the world, collaborating with fellow Developers, Product Managers, User Experience Designers and Operation Engineers to design, test and safeguard availability, performance and usability of our business-critical functionalities that delight both internal business and external end-users. You will collaborate with experienced engineers across countries and functions, solving complex distributed-systems and payment-platform challenges at significant scale. This role offers strong opportunities to deepen your expertise in QA & AI technology. Job Description: Design and execute test plans for payment/financial products, APIs, integrations, and financial workflows. Perform functional, integration, regression, end-to-end, and production validation testing. Test critical scenarios such as payment success and failure, retries, timeouts, duplicate requests, reversals, refunds, and reconciliation. Develop and maintain automated tests for APIs and backend services. Identify, investigate, and track defects; work with engineers to drive issues to resolution. Participate in release quality assessment, incident investigation, and root-cause analysis. Improve test coverage, QA processes, automation frameworks, and CI/CD quality gates. Collaborate with local/regional teams to deliver reliable payment services across multiple markets. Requirements: Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience. 2+ years of experience in QA, software testing, test engineering, or quality assurance. Experience testing backend services, REST APIs, microservices, or distributed systems. Familiarity with API testing tools such as Postman, Swagger, REST Assured, or similar tools. Basic to intermediate SQL skills for data validation and troubleshooting. Hands-on experience in UI and Mobile Automation framework such as Playwright, Cypress, or WebdriverIO. Strong programming/scripting skills in Python, JavaScript/TypeScript. Understanding of software testing principles, defect lifecycle, and Agile development practices. Strong analytical and problem-solving skills, with attention to detail. Good communication skills and the ability to work with international, cross-functional teams. Willingness to learn AI, use AI to facilitate and enhance quality .",
+    "seniorityLevel": "Associate",
+    "employmentType": "Full-time",
+    "applicants": "29",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 81,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Skill cocok: JavaScript, Python, SQL, Git, REST API, TypeScript",
+      "Belum terlihat: HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 26,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Together with our passionate and driven teams, you'll get to develop your skills, build on industry knowledge and collaborate with global teams in a dynamic space.",
+      "You will collaborate with experienced engineers across countries and functions, solving complex distributed-systems and payment-platform challenges at significant scale.",
+      "Perform functional, integration, regression, end-to-end, and production validation testing.",
+      "Requirements: Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience.",
+      "2+ years of experience in QA, software testing, test engineering, or quality assurance.",
+      "Experience testing backend services, REST APIs, microservices, or distributed systems.",
+      "Familiarity with API testing tools such as Postman, Swagger, REST Assured, or similar tools.",
+      "Basic to intermediate SQL skills for data validation and troubleshooting."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Strong programming/scripting skills in Python, JavaScript/TypeScript.",
+        "Strong analytical and problem-solving skills, with attention to detail."
+      ],
+      "nice": [
+        "Familiarity with API testing tools such as Postman, Swagger, REST Assured, or similar tools."
+      ],
+      "pengalaman": [
+        "You will collaborate with experienced engineers across countries and functions, solving complex distributed-systems and payment-platform challenges at significant scale.",
+        "2+ years of experience in QA, software testing, test engineering, or quality assurance.",
+        "Experience testing backend services, REST APIs, microservices, or distributed systems.",
+        "Hands-on experience in UI and Mobile Automation framework such as Playwright, Cypress, or WebdriverIO."
+      ],
+      "pendidikan": [
+        "Requirements: Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience."
+      ],
+      "umum": [
+        "Together with our passionate and driven teams, you'll get to develop your skills, build on industry knowledge and collaborate with global teams in a dynamic space.",
+        "Perform functional, integration, regression, end-to-end, and production validation testing.",
+        "Basic to intermediate SQL skills for data validation and troubleshooting.",
+        "Understanding of software testing principles, defect lifecycle, and Agile development practices.",
+        "Good communication skills and the ability to work with international, cross-functional teams."
+      ],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": "Bachelor’s degree"
+    },
+    "_skor_cv": ""
+  }
+]
