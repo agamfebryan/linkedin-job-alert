@@ -1,79 +1,166 @@
 [
   {
-    "id": "4505223606",
-    "title": "Data Engineer",
-    "company": "Nityo Infotech Indonesia",
-    "location": "Jakarta, Indonesia",
+    "id": "4505241423",
+    "title": "Backend Engineer",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Yogyakarta, Yogyakarta, Indonesia",
     "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505223606",
-    "description": "Location: Mega Kuningan, South Jakarta Department: Data & Analytics Employment Type: Full-time, Permanent Working Arrangement: 100% Work From Office (WFO) Working Hours: Monday–Friday, 09:00–18:00 About the Role We are looking for a hands-on Data Engineer to build and maintain a regional data platform and data products using Google Cloud Platform (GCP), particularly BigQuery. You will be responsible for developing data pipelines, transforming structured and unstructured data, and building reliable data products that support credit decision-making, analytics, reporting, and business operations across Southeast Asia. You will work closely with the Data & Platform Architect and cross-functional teams to develop scalable data infrastructure as the business expands into new markets. Key Responsibilities Design, build, and maintain batch and streaming data pipelines using Google Cloud Platform, particularly BigQuery. Integrate data from various sources, including Loan Origination Systems (LOS), Loan Management Systems (LMS), CRM, applications, payment platforms, and external partners. Develop and maintain data transformation workflows using dbt or similar frameworks. Build and optimize data models for customer, loan origination, credit risk, collections, and financial data. Develop data products, feature tables, and APIs to support credit decision engines, recommendation systems, dashboards, and business reporting. Implement data extraction pipelines for PDFs, spreadsheets, and images using OCR, Document AI, and LLM-based technologies. Establish data quality checks, reconciliation processes, and pipeline monitoring to ensure data accuracy and reliability. Optimize BigQuery performance and data pipeline costs. Ensure data security and compliance with applicable data protection regulations. Collaborate with engineering, Credit Risk, Operations, Customer Success, Collections, and Finance teams across Southeast Asia. Maintain technical documentation for data pipelines, models, and data processes. Minimum Requirements Bachelor's degree in Computer Science, Information Systems, Engineering, Statistics, or a related field. 4–7 years of hands-on Data Engineering experience, preferably within consumer fintech, internet companies, e-commerce, ride-hailing, marketplaces, or management consulting. Strong proficiency in SQL and Python. Hands-on experience with Google BigQuery and the Google Cloud Platform (GCP) ecosystem. Experience with at least two or three of the following GCP services: Cloud Storage Pub/Sub Dataflow Datastream Cloud Composer (Airflow) Cloud Run or Cloud Functions Proven experience building and maintaining production batch and streaming data pipelines. Experience with API and JSON data ingestion. Familiarity with dbt or similar data transformation frameworks and dimensional data modelling. Proficiency in Git, version control, testing, and code documentation. Good command of Bahasa Indonesia and English, both written and spoken. Preferred Qualifications Experience developing regional or multi-country data platforms. Exposure to lending, credit risk, loan repayment, collections, or financial services data. Experience building data products and APIs for recommendation systems, personalization, or decision-making platforms. Familiarity with Document AI, OCR, or LLM-based data extraction. Experience with Change Data Capture (CDC), Terraform, Docker, or data quality frameworks such as Great Expectations. Google Cloud Associate Data Practitioner or Professional Data Engineer certification is an advantage.",
+    "url": "https://www.linkedin.com/jobs/view/4505241423",
+    "description": "Responsibilities Develop backend components of future products using Node.js / Golang as the framework Contribute actively in the system design phase to enable highly-scalable and highly-available service Requirements Min. 2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g. use of advanced algorithms and data structures, OS, network, database) Have experience & strong knowledge working on high-traffic, latency sensitive backend systems Experienced in using Linux/Unix development environment Working knowledge in GCP is considered an added value Experience using version control systems like Git Basic understanding of Redis, RabbitMQ/Kafka, and CI/CD tools Experience in system architecture design for highly-scalable and highly-available system",
     "seniorityLevel": "Entry level",
     "employmentType": "Full-time",
     "applicants": "25",
     "sumber": "linkedin",
-    "mode_kerja": "On-site",
+    "mode_kerja": "",
     "durasi": "",
     "gaji_tertera": "",
-    "_score": 81,
+    "_score": 68,
     "_reasons": [
-      "Lokasi cocok: Jakarta, Indonesia",
+      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
       "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: Python, SQL, Git, Docker",
-      "Belum terlihat: JavaScript, HTML, CSS"
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
     ],
     "_subscores": {
       "dasar": 50,
-      "skill": 18,
+      "skill": 5,
       "lokasi": 5,
       "level": 8
     },
     "_requirements": [
-      "Establish data quality checks, reconciliation processes, and pipeline monitoring to ensure data accuracy and reliability.",
-      "Minimum Requirements Bachelor's degree in Computer Science, Information Systems, Engineering, Statistics, or a related field.",
-      "4–7 years of hands-on Data Engineering experience, preferably within consumer fintech, internet companies, e-commerce, ride-hailing, marketplaces, or management consulting.",
-      "Hands-on experience with Google BigQuery and the Google Cloud Platform (GCP) ecosystem.",
-      "Experience with API and JSON data ingestion.",
-      "Familiarity with dbt or similar data transformation frameworks and dimensional data modelling.",
-      "Proficiency in Git, version control, testing, and code documentation.",
-      "Preferred Qualifications Experience developing regional or multi-country data platforms."
+      "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
     ],
     "_req_struct": {
       "wajib": [],
-      "nice": [
-        "Familiarity with dbt or similar data transformation frameworks and dimensional data modelling.",
-        "Familiarity with Document AI, OCR, or LLM-based data extraction."
-      ],
+      "nice": [],
       "pengalaman": [
-        "4–7 years of hands-on Data Engineering experience, preferably within consumer fintech, internet companies, e-commerce, ride-hailing, marketplaces, or management consulting.",
-        "Hands-on experience with Google BigQuery and the Google Cloud Platform (GCP) ecosystem.",
-        "Experience with API and JSON data ingestion.",
-        "Preferred Qualifications Experience developing regional or multi-country data platforms.",
-        "Experience building data products and APIs for recommendation systems, personalization, or decision-making platforms.",
-        "Experience with Change Data Capture (CDC), Terraform, Docker, or data quality frameworks such as Great Expectations."
+        "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
       ],
-      "pendidikan": [
-        "Minimum Requirements Bachelor's degree in Computer Science, Information Systems, Engineering, Statistics, or a related field."
-      ],
-      "umum": [
-        "Establish data quality checks, reconciliation processes, and pipeline monitoring to ensure data accuracy and reliability.",
-        "Proficiency in Git, version control, testing, and code documentation."
-      ],
-      "pengalaman_tahun": "min 7",
-      "pendidikan_min": "Bachelor's degree in Computer Science"
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
     },
     "_skor_cv": ""
   },
   {
-    "id": "4505231364",
-    "title": "Website Designer-Developer, Full-Stack – AI-Assisted Design and Modern Framework Builds, From Concept to Launch, Full-Time in Ubud",
+    "id": "4505237552",
+    "title": "Backend Engineer",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505237552",
+    "description": "Responsibilities Develop backend components of future products using Node.js / Golang as the framework Contribute actively in the system design phase to enable highly-scalable and highly-available service Requirements Min. 2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g. use of advanced algorithms and data structures, OS, network, database) Have experience & strong knowledge working on high-traffic, latency sensitive backend systems Experienced in using Linux/Unix development environment Working knowledge in GCP is considered an added value Experience using version control systems like Git Basic understanding of Redis, RabbitMQ/Kafka, and CI/CD tools Experience in system architecture design for highly-scalable and highly-available system",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [
+        "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
+      ],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505229958",
+    "title": "Full Stack Engineer",
+    "company": "Jubelio",
+    "location": "Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505229958",
+    "description": "Responsibilities Writing code in languages like GO, NodeJS, Python, Typescript and PostgreSQL databases. Enhance our existing back-end system that runs on the cloud. Assist with monitoring and responding to reported product issues from internal and external sources. Analyze complex application, system and infrastructure issues. Continuously improve code quality, and user experience. Familiarize on all production changes being made to the environment and actively offer constructive means to reduce potential impacts from change. Troubleshoot issues and provide technical solutions. Requirements Bachelor's degree in computer science, Engineering, or a related field. More than 1-3 years of development experience as a Software Developer. Previous experience of working in E-commerce, WMS, and SaaS company is an huge advantage. Proficient in GO, NodeJS, Python, Typescript and PostgreSQL databases. Have experience in API Integration & Restful API development and documentation. Have experience in the architectural patterns of a large, high-scale service application Familiar and experienced with chart based framework (e.g: d3.js, chart.js, or plotly) Previous experience with big data and analytic is an advantage. Understand Flowchart, Business Model, Sequence Diagram etc. Basic knowledge of AI and Analytics is an advantage. Fast learner & good analytical thinking Strong problem solving and troubleshooting skills. You have passion in learning, improving and contributing to projects with a strong sense of ownership.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "26",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 79,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Python, SQL, PostgreSQL, TypeScript",
+      "Belum terlihat: JavaScript, Git, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 16,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Continuously improve code quality, and user experience.",
+      "Familiarize on all production changes being made to the environment and actively offer constructive means to reduce potential impacts from change.",
+      "Requirements Bachelor's degree in computer science, Engineering, or a related field.",
+      "More than 1-3 years of development experience as a Software Developer.",
+      "Previous experience of working in E-commerce, WMS, and SaaS company is an huge advantage.",
+      "Proficient in GO, NodeJS, Python, Typescript and PostgreSQL databases.",
+      "Have experience in API Integration & Restful API development and documentation.",
+      "Basic knowledge of AI and Analytics is an advantage."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Fast learner & good analytical thinking Strong problem solving and troubleshooting skills."
+      ],
+      "nice": [
+        "Familiarize on all production changes being made to the environment and actively offer constructive means to reduce potential impacts from change.",
+        "Basic knowledge of AI and Analytics is an advantage."
+      ],
+      "pengalaman": [
+        "Continuously improve code quality, and user experience.",
+        "More than 1-3 years of development experience as a Software Developer.",
+        "Previous experience of working in E-commerce, WMS, and SaaS company is an huge advantage.",
+        "Have experience in API Integration & Restful API development and documentation."
+      ],
+      "pendidikan": [
+        "Requirements Bachelor's degree in computer science, Engineering, or a related field."
+      ],
+      "umum": [
+        "Proficient in GO, NodeJS, Python, Typescript and PostgreSQL databases."
+      ],
+      "pengalaman_tahun": "min 1",
+      "pendidikan_min": "Bachelor's degree in computer science"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505242528",
+    "title": "Full-Stack Website Designer-Developer – AI Design and Development, Modern Frameworks, Client Websites from Concept to Launch, Full-Time in Ubud",
     "company": "Gaia Digital Agency",
     "location": "Ubud, Bali, Indonesia",
     "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505231364",
-    "description": "Our studio in Ubud, Bali, is where Gaia Digital Agency designs and builds websites for clients, including hotels, villas, resorts and other hospitality brands. We are looking for one full-stack person who can design a client website and then develop it properly and quickly, taking the work from the first design through to launch. What you'll do • Design client websites using AI design tools such as Claude Design, while keeping the final visual decisions in your own hands • Develop each site on the modern framework that suits it, such as Next.js, React, Astro or Nuxt, using Node where a project needs it, together with static site generation or a headless CMS such as Payload • Manage hosting, deployment and launch, and continue caring for the site after it is live What we're looking for • Live client websites that you designed and developed yourself • Genuine full-stack work on modern frameworks, covering the front-end, the build, the back-end and deployment, not page-builder-only work • Daily use of AI tools for both design and development, such as Claude Design, Claude Code, Cursor, or another agentic workflow • A strong visual design eye combined with clean, reliable code • Comfortable working with clients in English • A plus: hospitality, villa, hotel, luxury or brand websites This is a full-time, on-site role at our studio in Ubud, Bali. Candidates who are relocating to Bali are welcome. To apply, send a portfolio link or examples of live sites you designed and built, your expected monthly salary, and your notice period.",
+    "url": "https://www.linkedin.com/jobs/view/4505242528",
+    "description": "Gaia Digital Agency works from our studio in Ubud, Bali, designing and building websites for clients, including hotels, villas, resorts and other hospitality brands. We are looking for one full-stack person who designs a client website and then develops it properly and quickly, from the first design through to launch. What you'll do • Design client websites using AI design tools such as Claude Design, while keeping the final visual decisions in your own hands • Develop each site on the modern framework that suits it, such as Next.js, React, Astro or Nuxt, using Node where a project needs it, together with static site generation or a headless CMS such as Payload • Manage hosting, deployment and launch, and continue caring for the site after it is live What we're looking for • Live client websites that you designed and developed yourself • Genuine full-stack work on modern frameworks, covering the front-end, the build, the back-end and deployment, not page-builder-only work • Daily use of AI tools for both design and development, such as Claude Design, Claude Code, Cursor, or another agentic workflow • A strong visual design eye combined with clean, reliable code • Comfortable working with clients in English • A plus: hospitality, villa, hotel, luxury or brand websites This is a full-time, on-site role at our studio in Ubud, Bali. Candidates who are relocating to Bali are welcome. To apply, send a portfolio link or examples of live sites you designed and built, your expected monthly salary, and your notice period.",
     "seniorityLevel": "Entry level",
     "employmentType": "Full-time",
-    "applicants": "28",
+    "applicants": "25",
     "sumber": "linkedin",
     "mode_kerja": "On-site",
     "durasi": "",
@@ -103,277 +190,6 @@
       ],
       "pengalaman_tahun": "",
       "pendidikan_min": ""
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4504991643",
-    "title": "Management Trainee Program",
-    "company": "VIF Sona Topas Jakarta",
-    "location": "Jakarta, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4504991643",
-    "description": "Company Description Viction.id (Victory Education) is an education-focused platform that helps trading through engaging, research-based learning. The company delivers simple, relatable content across YouTube, social media, and its website, emphasizing real-time strategies rather than hype. Located in Sudirman, South Jakarta, Viction.id offers mentorship and insights from industry practitioners to build confident and informed traders. The team is committed to making trading education accessible, fun, and grounded in solid analysis, encouraging learners to take smart, well-informed steps in the trading world. Role Description The Management Trainee Program is a full-time, on-site role based in Jakarta, Indonesia. Trainees will participate in structured training on financial markets, trading products, and investment strategies, while learning how to interpret market data and economic news. Day-to-day activities include attending classroom and on-the-job training sessions, supporting senior team members with basic market analysis, and preparing reports and presentations related to trading and client education. Trainees will engage with internal teams to understand business operations, client service standards, and compliance requirements, and will contribute to educational content or workshops for clients under guidance. The program is designed to develop future professionals who can grow into specialist or leadership roles within the trading and investment services environment. Qualifications Strong analytical and numerical abilities with interest in financial markets, trading, and investment. Good communication and presentation skills in en_US and Indonesian, with the ability to explain complex concepts clearly. Ability to learn quickly, work collaboratively in a team, and adapt in a fast-paced, highly regulated environment. Proficiency in basic office software (e.g., spreadsheets, presentations) and comfort with digital tools and online learning platforms. Bachelor’s degree (or final-year student) in Finance, Economics, Business, Management, or a related field is preferred. High integrity, attention to detail, and a strong commitment to professional and ethical standards. Willingness to work on-site in Jakarta Sudirman and participate fully in structured training and rotational assignments.",
-    "seniorityLevel": "Internship",
-    "employmentType": "Full-time",
-    "applicants": "25",
-    "sumber": "linkedin",
-    "mode_kerja": "On-site",
-    "durasi": "",
-    "gaji_tertera": "rp",
-    "_score": 60,
-    "_reasons": [
-      "Lokasi cocok: Jakarta, Indonesia",
-      "Skill cocok: Git",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 5,
-      "lokasi": 5,
-      "level": 0
-    },
-    "_requirements": [
-      "Qualifications Strong analytical and numerical abilities with interest in financial markets, trading, and investment.",
-      "Good communication and presentation skills in en_US and Indonesian, with the ability to explain complex concepts clearly.",
-      "Ability to learn quickly, work collaboratively in a team, and adapt in a fast-paced, highly regulated environment.",
-      "Bachelor’s degree (or final-year student) in Finance, Economics, Business, Management, or a related field is preferred."
-    ],
-    "_req_struct": {
-      "wajib": [
-        "Qualifications Strong analytical and numerical abilities with interest in financial markets, trading, and investment."
-      ],
-      "nice": [],
-      "pengalaman": [],
-      "pendidikan": [
-        "Bachelor’s degree (or final-year student) in Finance, Economics, Business, Management, or a related field is preferred."
-      ],
-      "umum": [
-        "Good communication and presentation skills in en_US and Indonesian, with the ability to explain complex concepts clearly.",
-        "Ability to learn quickly, work collaboratively in a team, and adapt in a fast-paced, highly regulated environment."
-      ],
-      "pengalaman_tahun": "",
-      "pendidikan_min": "Bachelor’s degree"
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4492057439",
-    "title": "Sampoerna Internship Program - Finance Intern",
-    "company": "PT HM Sampoerna Tbk.",
-    "location": "Surabaya, East Java, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4492057439",
-    "description": "Finance Intern - Fixed Assets Physical Count Location: Surabaya, Indonesia Working Pattern: Onsite Expected Join Date: March 2027 At PMI, we’ve chosen to do something incredible. We’ve transformed our business and are building our future on one clear purpose—to deliver a smoke-free future. With huge change comes huge opportunity. So, wherever you join us, you’ll enjoy the freedom to dream up and deliver better, brighter solutions and the space to move your career forward in endlessly different directions. Join the GBS Fixed Asset & Capex Team for a six-month internship supporting the 2027 physical count of fixed and leased assets across multiple entities and locations in Indonesia. You will also assist with an improvement project exploring opportunities to simplify, automate, and enhance the physical count process. Impact You’ll Own Support the completion of planned physical counts in line with the approved scope and sampling approach. Assist the team in maintaining accurate and complete asset-count documentation. Help identify opportunities to reduce manual work and improve process efficiency. Support the development of practical improvements using VBA macros, automation, or potential AI solutions. What You’ll Do Support physical counts of fixed and leased assets at assigned locations. Assist with validating asset information against available records. Document count results and support follow-up on identified differences. Support the preparation of data and evidence required for review. Assist with fieldwork coordination across relevant cost centers and locations. Identify opportunities to simplify and automate physical-count activities. Support the development and testing of VBA macros, automation, or potential AI use cases. Skills & Capabilities Must-haves Current university student or recent graduate in a relevant discipline. Strong attention to detail and commitment to data accuracy. Good analytical, organizational, and problem-solving skills. Working knowledge of Microsoft Excel. Good communication and collaboration skills. Willingness to support fieldwork at assigned locations. Ability to work responsibly with financial and asset information. Nice-to-haves Familiarity with VBA macros, automation tools, or AI applications. Interest in fixed assets, finance operations, audit, or process improvement. Experience working with data reconciliation or reporting. Application Process Digital Interview, Online Assessment Test, HR Interview, User Interview We believe that diverse perspectives and experiences make us stronger. As an equal opportunity employer, we are committed to creating a workplace where every individual feels welcomed, respected, valued, and empowered to reach their full potential. We encourage applications from people of all backgrounds and identities, and provide reasonable accommodations to ensure an accessible recruitment process. If you need support or adjustments during your application, let us know—we’re here to help you succeed. #sampoerna 35874",
-    "seniorityLevel": "Not Applicable",
-    "employmentType": "Full-time",
-    "applicants": "200",
-    "sumber": "linkedin",
-    "mode_kerja": "On-site",
-    "durasi": "",
-    "gaji_tertera": "rp",
-    "_score": 60,
-    "_reasons": [
-      "Lokasi cocok: Surabaya, East Java, Indonesia",
-      "Skill cocok: Git",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 5,
-      "lokasi": 5,
-      "level": 0
-    },
-    "_requirements": [
-      "Support the preparation of data and evidence required for review.",
-      "Support the development and testing of VBA macros, automation, or potential AI use cases.",
-      "Skills & Capabilities Must-haves Current university student or recent graduate in a relevant discipline.",
-      "Good analytical, organizational, and problem-solving skills.",
-      "Working knowledge of Microsoft Excel.",
-      "Good communication and collaboration skills.",
-      "Ability to work responsibly with financial and asset information.",
-      "Nice-to-haves Familiarity with VBA macros, automation tools, or AI applications."
-    ],
-    "_req_struct": {
-      "wajib": [
-        "Support the preparation of data and evidence required for review.",
-        "Skills & Capabilities Must-haves Current university student or recent graduate in a relevant discipline."
-      ],
-      "nice": [
-        "Nice-to-haves Familiarity with VBA macros, automation tools, or AI applications."
-      ],
-      "pengalaman": [
-        "Experience working with data reconciliation or reporting.",
-        "Application Process Digital Interview, Online Assessment Test, HR Interview, User Interview We believe that diverse perspectives and experiences make us stronger."
-      ],
-      "pendidikan": [],
-      "umum": [
-        "Support the development and testing of VBA macros, automation, or potential AI use cases.",
-        "Good analytical, organizational, and problem-solving skills.",
-        "Working knowledge of Microsoft Excel.",
-        "Good communication and collaboration skills.",
-        "Ability to work responsibly with financial and asset information."
-      ],
-      "pengalaman_tahun": "",
-      "pendidikan_min": ""
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4504993536",
-    "title": "Management Trainee Program (Jakarta)",
-    "company": "VIFX Career",
-    "location": "Jakarta, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4504993536",
-    "description": "Company Description Viction.id (Victory Education) is an education-focused platform that helps trading through engaging, research-based learning. The company delivers simple, relatable content across YouTube, social media, and its website, emphasizing real-time strategies rather than hype. Located in Sudirman, South Jakarta, Viction.id offers mentorship and insights from industry practitioners to build confident and informed traders. The team is committed to making trading education accessible, fun, and grounded in solid analysis, encouraging learners to take smart, well-informed steps in the trading world. Role Description The Management Trainee Program is a full-time, on-site role based in Jakarta, Indonesia. Trainees will participate in structured training on financial markets, trading products, and investment strategies, while learning how to interpret market data and economic news. Day-to-day activities include attending classroom and on-the-job training sessions, supporting senior team members with basic market analysis, and preparing reports and presentations related to trading and client education. Trainees will engage with internal teams to understand business operations, client service standards, and compliance requirements, and will contribute to educational content or workshops for clients under guidance. The program is designed to develop future professionals who can grow into specialist or leadership roles within the trading and investment services environment. Qualifications Strong analytical and numerical abilities with interest in financial markets, trading, and investment. Good communication and presentation skills in en_US and Indonesian, with the ability to explain complex concepts clearly. Ability to learn quickly, work collaboratively in a team, and adapt in a fast-paced, highly regulated environment. Proficiency in basic office software (e.g., spreadsheets, presentations) and comfort with digital tools and online learning platforms. Bachelor’s degree (or final-year student) in Finance, Economics, Business, Management, or a related field is preferred. High integrity, attention to detail, and a strong commitment to professional and ethical standards. Willingness to work on-site in Jakarta Sudirman and participate fully in structured training and rotational assignments.",
-    "seniorityLevel": "Internship",
-    "employmentType": "Full-time",
-    "applicants": "25",
-    "sumber": "linkedin",
-    "mode_kerja": "On-site",
-    "durasi": "",
-    "gaji_tertera": "rp",
-    "_score": 60,
-    "_reasons": [
-      "Lokasi cocok: Jakarta, Indonesia",
-      "Skill cocok: Git",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 5,
-      "lokasi": 5,
-      "level": 0
-    },
-    "_requirements": [
-      "Qualifications Strong analytical and numerical abilities with interest in financial markets, trading, and investment.",
-      "Good communication and presentation skills in en_US and Indonesian, with the ability to explain complex concepts clearly.",
-      "Ability to learn quickly, work collaboratively in a team, and adapt in a fast-paced, highly regulated environment.",
-      "Bachelor’s degree (or final-year student) in Finance, Economics, Business, Management, or a related field is preferred."
-    ],
-    "_req_struct": {
-      "wajib": [
-        "Qualifications Strong analytical and numerical abilities with interest in financial markets, trading, and investment."
-      ],
-      "nice": [],
-      "pengalaman": [],
-      "pendidikan": [
-        "Bachelor’s degree (or final-year student) in Finance, Economics, Business, Management, or a related field is preferred."
-      ],
-      "umum": [
-        "Good communication and presentation skills in en_US and Indonesian, with the ability to explain complex concepts clearly.",
-        "Ability to learn quickly, work collaboratively in a team, and adapt in a fast-paced, highly regulated environment."
-      ],
-      "pengalaman_tahun": "",
-      "pendidikan_min": "Bachelor’s degree"
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4505211277",
-    "title": "QA Automation",
-    "company": "MSBU Konsultan",
-    "location": "Tangerang, Banten, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505211277",
-    "description": "Required Qualifications • Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field is preferred. • 2+ years of overall experience in software testing, with strong focus on automation. • Hands-on experience in Web, Mobile, and API automation using tools like Playwright, Appium, and REST-based tools. • Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code. • Experience working with automation frameworks such as BDD frameworks (e.g., Cucumber) • Good understanding of SDLC • Experience in designing test strategies, writing test cases (positive, negative, edge cases and exploratory testing) • Proficiency in SQL • Strong analytical and debugging skills, with the ability to trace failures across distributed systems • Working knowledge of CI/CD pipelines and version control systems (e.g. Git, GitLab CI, Jenkins) Preferred Qualifications • Experience in payment systems, financial technology, banking applications, or anti-fraud systems industry. • Experience in transaction reconciliation and data matching. • Experience in data pipelines, ETL/ELT processes",
-    "seniorityLevel": "Entry level",
-    "employmentType": "Contract",
-    "applicants": "25",
-    "sumber": "linkedin",
-    "mode_kerja": "",
-    "durasi": "",
-    "gaji_tertera": "",
-    "_score": 83,
-    "_reasons": [
-      "Lokasi cocok: Tangerang, Banten, Indonesia",
-      "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: JavaScript, Python, SQL, Git",
-      "Belum terlihat: HTML, CSS"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 20,
-      "lokasi": 5,
-      "level": 8
-    },
-    "_requirements": [
-      "Required Qualifications",
-      "Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field is preferred.",
-      "2+ years of overall experience in software testing, with strong focus on automation.",
-      "Hands-on experience in Web, Mobile, and API automation using tools like Playwright, Appium, and REST-based tools.",
-      "Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code.",
-      "Experience working with automation frameworks such as BDD frameworks (e.g., Cucumber)",
-      "Good understanding of SDLC",
-      "Experience in designing test strategies, writing test cases (positive, negative, edge cases and exploratory testing)"
-    ],
-    "_req_struct": {
-      "wajib": [
-        "Required Qualifications",
-        "Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code.",
-        "Strong analytical and debugging skills, with the ability to trace failures across distributed systems"
-      ],
-      "nice": [
-        "Git, GitLab CI, Jenkins) Preferred Qualifications"
-      ],
-      "pengalaman": [
-        "2+ years of overall experience in software testing, with strong focus on automation.",
-        "Hands-on experience in Web, Mobile, and API automation using tools like Playwright, Appium, and REST-based tools.",
-        "Experience working with automation frameworks such as BDD frameworks (e.g., Cucumber)",
-        "Experience in designing test strategies, writing test cases (positive, negative, edge cases and exploratory testing)",
-        "Experience in payment systems, financial technology, banking applications, or anti-fraud systems industry.",
-        "Experience in transaction reconciliation and data matching.",
-        "Experience in data pipelines, ETL/ELT processes"
-      ],
-      "pendidikan": [
-        "Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field is preferred."
-      ],
-      "umum": [
-        "Good understanding of SDLC",
-        "Working knowledge of CI/CD pipelines and version control systems (e.g."
-      ],
-      "pengalaman_tahun": "min 2",
-      "pendidikan_min": "Bachelor’s degree"
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4506305079",
-    "title": "QA Manual (S1)",
-    "company": "Entrepreneur Trust Digital | Entrust Digital",
-    "location": "Grogol Petamburan, Jakarta, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4506305079",
-    "description": "PT. Entrepreneur Trust Digital provide clients with our professional team which are adapt with all the latest technologies. Our services in IT Outsourcing are an efficient way to deliver IT solutions to any business to boost business performance. We are looking for talented individuals for Quality Assurance Manual 1-2 years experience (PROFESSIONAL) Education S1 Bachelor's degree (WAJIB) Placement: Jakarta Pusat / Jakarta Selatan FOR BANKING ASAP / 2 week notice Contract (Extendable) Job Details Creating test scenario documents Creating positive and negative test scenarios Conducting functional, data, and performance testing of the BRI platform Creating automated test scripts Creating test result documents in accordance with BRI standards Conducting user acceptance tests Creating UAT minutes (UAT) documents based on features and functions Job type: Contract Fulltime Onsite- Jakarta, Working Onsite: Monday-Friday; WFO in Jakarta",
-    "seniorityLevel": "Associate",
-    "employmentType": "Full-time",
-    "applicants": "25",
-    "sumber": "linkedin",
-    "mode_kerja": "On-site",
-    "durasi": "",
-    "gaji_tertera": "IDR 5,500,000.00",
-    "_score": 60,
-    "_reasons": [
-      "Lokasi cocok: Grogol Petamburan, Jakarta, Indonesia",
-      "Skill cocok: Git",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 5,
-      "lokasi": 5,
-      "level": 0
-    },
-    "_requirements": [],
-    "_req_struct": {
-      "wajib": [],
-      "nice": [],
-      "pengalaman": [],
-      "pendidikan": [],
-      "umum": [],
-      "pengalaman_tahun": "min 1",
-      "pendidikan_min": "S1 Bachelor"
     },
     "_skor_cv": ""
   }
