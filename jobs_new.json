@@ -1,184 +1,33 @@
 [
   {
-    "id": "4505241423",
-    "title": "Backend Engineer",
-    "company": "Dealls – Jobs, CV & Mentoring",
-    "location": "Yogyakarta, Yogyakarta, Indonesia",
+    "id": "4496999753",
+    "title": "Demand Planning-ShopeFood",
+    "company": "Shopee",
+    "location": "Jakarta, Indonesia",
     "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505241423",
-    "description": "Responsibilities Develop backend components of future products using Node.js / Golang as the framework Contribute actively in the system design phase to enable highly-scalable and highly-available service Requirements Min. 2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g. use of advanced algorithms and data structures, OS, network, database) Have experience & strong knowledge working on high-traffic, latency sensitive backend systems Experienced in using Linux/Unix development environment Working knowledge in GCP is considered an added value Experience using version control systems like Git Basic understanding of Redis, RabbitMQ/Kafka, and CI/CD tools Experience in system architecture design for highly-scalable and highly-available system",
-    "seniorityLevel": "Entry level",
+    "url": "https://www.linkedin.com/jobs/view/4496999753",
+    "description": "Job Description Define and drive the short-term and long-term demand plan for ShopeeFood and instant delivery services to align with management direction on revenue, cost, and transaction targets within the project period Lead Profit and Loss (P&L) management, budgeting, and forecasting activities for ShopeeFood and instant delivery operations to enhance services for users and merchants Monitor and forecast trends across revenue, costs, transactions, promotions, and merchant investments, conducting detailed data analysis to deliver comprehensive reports to stakeholders Evaluate and prepare commercial proposals for merchant campaigns and food-related initiatives within the project scope Design and propose growth experiments and A/B tests to achieve topline targets within established budget constraints Collaborate closely with cross-functional teams—including Marketing, Business Development, Business Intelligence, and Product Management—to continuously optimise key performance metrics Drive end-to-end project initiatives across multiple stakeholders and functions, translating data insights into structured, actionable strategies Requirements Bachelor's degree in Business, Economics, Data Analytics, Engineering, Finance, Marketing, or related fields 2 to 5 years of relevant working experience in demand planning, business strategy, project management, management consulting, or related commercial functions Hands-on experience in Profit and Loss (P&L) management, budgeting, and financial forecasting Proficiency in spreadsheet tools (Microsoft Excel and Google Sheets) and presentation software (Google Slides) for daily data modelling and reporting Working knowledge of SQL for data extraction and analysis (advanced SQL proficiency is an advantage) Practical experience in designing, executing, and analyzing A/B tests and growth experiments Strong analytical mindset with the ability to process complex data and translate insights into structured, actionable strategies Excellent communication and presentation skills to synthesise data into clear narratives for non-technical, cross-functional audiences Demonstrated ability to manage and drive projects across multiple stakeholders and functions Agile and adaptable, thriving in a fast-paced, dynamic environment while managing multiple simultaneous initiatives",
+    "seniorityLevel": "Mid-Senior level",
     "employmentType": "Full-time",
-    "applicants": "25",
+    "applicants": "188",
     "sumber": "linkedin",
     "mode_kerja": "",
     "durasi": "",
     "gaji_tertera": "",
-    "_score": 68,
+    "_score": 60,
     "_reasons": [
-      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
-      "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: Git",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Skill cocok: SQL",
+      "Belum terlihat: JavaScript, Python, Git, HTML"
     ],
     "_subscores": {
       "dasar": 50,
       "skill": 5,
       "lokasi": 5,
-      "level": 8
+      "level": 0
     },
     "_requirements": [
-      "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
-    ],
-    "_req_struct": {
-      "wajib": [],
-      "nice": [],
-      "pengalaman": [
-        "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
-      ],
-      "pendidikan": [],
-      "umum": [],
-      "pengalaman_tahun": "min 2",
-      "pendidikan_min": ""
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4505237552",
-    "title": "Backend Engineer",
-    "company": "Dealls – Jobs, CV & Mentoring",
-    "location": "Jakarta, Jakarta, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505237552",
-    "description": "Responsibilities Develop backend components of future products using Node.js / Golang as the framework Contribute actively in the system design phase to enable highly-scalable and highly-available service Requirements Min. 2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g. use of advanced algorithms and data structures, OS, network, database) Have experience & strong knowledge working on high-traffic, latency sensitive backend systems Experienced in using Linux/Unix development environment Working knowledge in GCP is considered an added value Experience using version control systems like Git Basic understanding of Redis, RabbitMQ/Kafka, and CI/CD tools Experience in system architecture design for highly-scalable and highly-available system",
-    "seniorityLevel": "Entry level",
-    "employmentType": "Full-time",
-    "applicants": "25",
-    "sumber": "linkedin",
-    "mode_kerja": "",
-    "durasi": "",
-    "gaji_tertera": "",
-    "_score": 68,
-    "_reasons": [
-      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
-      "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: Git",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 5,
-      "lokasi": 5,
-      "level": 8
-    },
-    "_requirements": [
-      "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
-    ],
-    "_req_struct": {
-      "wajib": [],
-      "nice": [],
-      "pengalaman": [
-        "2 years of experience as a backend developer, preferably familiar with Node.js & Golang Solid knowledge and understanding in computer science (e.g."
-      ],
-      "pendidikan": [],
-      "umum": [],
-      "pengalaman_tahun": "min 2",
-      "pendidikan_min": ""
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4505229958",
-    "title": "Full Stack Engineer",
-    "company": "Jubelio",
-    "location": "Jakarta, Jakarta, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505229958",
-    "description": "Responsibilities Writing code in languages like GO, NodeJS, Python, Typescript and PostgreSQL databases. Enhance our existing back-end system that runs on the cloud. Assist with monitoring and responding to reported product issues from internal and external sources. Analyze complex application, system and infrastructure issues. Continuously improve code quality, and user experience. Familiarize on all production changes being made to the environment and actively offer constructive means to reduce potential impacts from change. Troubleshoot issues and provide technical solutions. Requirements Bachelor's degree in computer science, Engineering, or a related field. More than 1-3 years of development experience as a Software Developer. Previous experience of working in E-commerce, WMS, and SaaS company is an huge advantage. Proficient in GO, NodeJS, Python, Typescript and PostgreSQL databases. Have experience in API Integration & Restful API development and documentation. Have experience in the architectural patterns of a large, high-scale service application Familiar and experienced with chart based framework (e.g: d3.js, chart.js, or plotly) Previous experience with big data and analytic is an advantage. Understand Flowchart, Business Model, Sequence Diagram etc. Basic knowledge of AI and Analytics is an advantage. Fast learner & good analytical thinking Strong problem solving and troubleshooting skills. You have passion in learning, improving and contributing to projects with a strong sense of ownership.",
-    "seniorityLevel": "Entry level",
-    "employmentType": "Full-time",
-    "applicants": "26",
-    "sumber": "linkedin",
-    "mode_kerja": "",
-    "durasi": "",
-    "gaji_tertera": "",
-    "_score": 79,
-    "_reasons": [
-      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
-      "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: Python, SQL, PostgreSQL, TypeScript",
-      "Belum terlihat: JavaScript, Git, HTML, CSS"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 16,
-      "lokasi": 5,
-      "level": 8
-    },
-    "_requirements": [
-      "Continuously improve code quality, and user experience.",
-      "Familiarize on all production changes being made to the environment and actively offer constructive means to reduce potential impacts from change.",
-      "Requirements Bachelor's degree in computer science, Engineering, or a related field.",
-      "More than 1-3 years of development experience as a Software Developer.",
-      "Previous experience of working in E-commerce, WMS, and SaaS company is an huge advantage.",
-      "Proficient in GO, NodeJS, Python, Typescript and PostgreSQL databases.",
-      "Have experience in API Integration & Restful API development and documentation.",
-      "Basic knowledge of AI and Analytics is an advantage."
-    ],
-    "_req_struct": {
-      "wajib": [
-        "Fast learner & good analytical thinking Strong problem solving and troubleshooting skills."
-      ],
-      "nice": [
-        "Familiarize on all production changes being made to the environment and actively offer constructive means to reduce potential impacts from change.",
-        "Basic knowledge of AI and Analytics is an advantage."
-      ],
-      "pengalaman": [
-        "Continuously improve code quality, and user experience.",
-        "More than 1-3 years of development experience as a Software Developer.",
-        "Previous experience of working in E-commerce, WMS, and SaaS company is an huge advantage.",
-        "Have experience in API Integration & Restful API development and documentation."
-      ],
-      "pendidikan": [
-        "Requirements Bachelor's degree in computer science, Engineering, or a related field."
-      ],
-      "umum": [
-        "Proficient in GO, NodeJS, Python, Typescript and PostgreSQL databases."
-      ],
-      "pengalaman_tahun": "min 1",
-      "pendidikan_min": "Bachelor's degree in computer science"
-    },
-    "_skor_cv": ""
-  },
-  {
-    "id": "4505242528",
-    "title": "Full-Stack Website Designer-Developer – AI Design and Development, Modern Frameworks, Client Websites from Concept to Launch, Full-Time in Ubud",
-    "company": "Gaia Digital Agency",
-    "location": "Ubud, Bali, Indonesia",
-    "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505242528",
-    "description": "Gaia Digital Agency works from our studio in Ubud, Bali, designing and building websites for clients, including hotels, villas, resorts and other hospitality brands. We are looking for one full-stack person who designs a client website and then develops it properly and quickly, from the first design through to launch. What you'll do • Design client websites using AI design tools such as Claude Design, while keeping the final visual decisions in your own hands • Develop each site on the modern framework that suits it, such as Next.js, React, Astro or Nuxt, using Node where a project needs it, together with static site generation or a headless CMS such as Payload • Manage hosting, deployment and launch, and continue caring for the site after it is live What we're looking for • Live client websites that you designed and developed yourself • Genuine full-stack work on modern frameworks, covering the front-end, the build, the back-end and deployment, not page-builder-only work • Daily use of AI tools for both design and development, such as Claude Design, Claude Code, Cursor, or another agentic workflow • A strong visual design eye combined with clean, reliable code • Comfortable working with clients in English • A plus: hospitality, villa, hotel, luxury or brand websites This is a full-time, on-site role at our studio in Ubud, Bali. Candidates who are relocating to Bali are welcome. To apply, send a portfolio link or examples of live sites you designed and built, your expected monthly salary, and your notice period.",
-    "seniorityLevel": "Entry level",
-    "employmentType": "Full-time",
-    "applicants": "25",
-    "sumber": "linkedin",
-    "mode_kerja": "On-site",
-    "durasi": "",
-    "gaji_tertera": "",
-    "_score": 66,
-    "_reasons": [
-      "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: Git, React",
-      "Belum terlihat: JavaScript, Python, SQL, HTML"
-    ],
-    "_subscores": {
-      "dasar": 50,
-      "skill": 8,
-      "lokasi": 0,
-      "level": 8
-    },
-    "_requirements": [
-      "Candidates who are relocating to Bali are welcome."
+      "Job Description Define and drive the short-term and long-term demand plan for ShopeeFood and instant delivery services to align with management direction on revenue, cost, and tran"
     ],
     "_req_struct": {
       "wajib": [],
@@ -186,10 +35,382 @@
       "pengalaman": [],
       "pendidikan": [],
       "umum": [
-        "Candidates who are relocating to Bali are welcome."
+        "Job Description Define and drive the short-term and long-term demand plan for ShopeeFood and instant delivery services to align with management direction on revenue, cost, and tran"
+      ],
+      "pengalaman_tahun": "min 5",
+      "pendidikan_min": "Bachelor's degree in Business"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505251406",
+    "title": "Graduate Management Trainee (Jakarta Area)",
+    "company": "Viction.id",
+    "location": "Setiabudi, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505251406",
+    "description": "Role Description The Graduate Management Trainee (Jakarta Area) will support day-to-day business operations, assist in executing educational and marketing initiatives, and contribute to projects that enhance Viction.id’s trading education platform. Responsibilities include conducting market and content research, helping prepare reports and presentations, supporting cross-functional teams (such as marketing, content, and operations), and assisting in coordinating on-site activities and internal workflows. The trainee will learn about trading education, digital content strategies, and operational management through mentorship and structured learning. This is a full-time, on-site role based in Setiabudi, South Jakarta. Qualifications Ability to conduct structured research, analyze data, and present insights clearly. Interest in trading, financial markets, and education-focused digital content. Strong communication skills, both written and verbal, in Bahasa Indonesia and English. Collaborative mindset, with the ability to work effectively in cross-functional teams. Strong organizational and time-management skills, with attention to detail. Recent graduate or final-year student in Business, Management, Finance, Communications, or a related field. Proficiency with basic office software (e.g., spreadsheets, presentations) and willingness to learn new tools. Demonstrated curiosity, adaptability, and willingness to learn in a fast-paced environment. Prior internship or project experience in education, digital media, trading, or related fields is an advantage.",
+    "seniorityLevel": "Internship",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: Setiabudi, Jakarta, Indonesia",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Qualifications Ability to conduct structured research, analyze data, and present insights clearly.",
+      "Strong communication skills, both written and verbal, in Bahasa Indonesia and English.",
+      "Collaborative mindset, with the ability to work effectively in cross-functional teams.",
+      "Strong organizational and time-management skills, with attention to detail.",
+      "Demonstrated curiosity, adaptability, and willingness to learn in a fast-paced environment.",
+      "Prior internship or project experience in education, digital media, trading, or related fields is an advantage."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Strong communication skills, both written and verbal, in Bahasa Indonesia and English.",
+        "Strong organizational and time-management skills, with attention to detail."
+      ],
+      "nice": [],
+      "pengalaman": [
+        "Prior internship or project experience in education, digital media, trading, or related fields is an advantage."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "Qualifications Ability to conduct structured research, analyze data, and present insights clearly.",
+        "Collaborative mindset, with the ability to work effectively in cross-functional teams.",
+        "Demonstrated curiosity, adaptability, and willingness to learn in a fast-paced environment."
       ],
       "pengalaman_tahun": "",
       "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505241424",
+    "title": "CEO Office Analyst",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505241424",
+    "description": "Responsibilities About the Role You’ll work directly with the CEO and leadership team to solve strategic challenges, drive special projects, and turn ideas into measurable results. This role blends analysis, execution, and cross-functional coordination—you’ll move between research, data, partnerships, and operations with speed and precision. What You’ll Do Support the CEO in strategic planning, decision-making, and execution of key initiatives. Conduct business and market analyses to guide high-impact decisions. Prepare reports, presentations, and proposals for internal and external stakeholders. Manage and track company OKRs, KPIs, and special project timelines. Collaborate across teams (marketing, product, partnerships, operations) to ensure strategic alignment. Identify growth opportunities and process improvements through data and insights. Requirements What We’re Looking For 1–3 years experience in management consulting, business strategy, or startup operations. Exceptional analytical, problem-solving, and communication skills. Advanced proficiency in Excel/Sheets and PowerPoint/Slides. Fluent in English and Bahasa Indonesia. Highly organized, self-driven, and comfortable managing multiple priorities. Able to thrive in fast-paced, ambiguous environments. Bonus Points Experience in HR tech, SaaS, or B2B industries. Strong storytelling skills—able to turn data into actionable insights. Why Join You’ll be at the center of Dealls’ mission to redefine how talent meets opportunity across Indonesia and Southeast Asia. Working directly with the CEO, you’ll learn how high-level strategy translates into execution—and play a key role in shaping Dealls’ next stage of growth.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rP",
+    "_score": 63,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 0,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Requirements What We’re Looking For 1–3 years experience in management consulting, business strategy, or startup operations.",
+      "Exceptional analytical, problem-solving, and communication skills.",
+      "Bonus Points Experience in HR tech, SaaS, or B2B industries.",
+      "Strong storytelling skills—able to turn data into actionable insights."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Strong storytelling skills—able to turn data into actionable insights."
+      ],
+      "nice": [],
+      "pengalaman": [
+        "Requirements What We’re Looking For 1–3 years experience in management consulting, business strategy, or startup operations.",
+        "Bonus Points Experience in HR tech, SaaS, or B2B industries."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "Exceptional analytical, problem-solving, and communication skills."
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505259041",
+    "title": "Graduate Management Trainee",
+    "company": "VIFX Digital",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505259041",
+    "description": ". Role Description The Graduate Management Trainee role at VIFX Digital is a full-time, on-site position based in the Jakarta Metropolitan Area. This role is designed to provide structured exposure to core business functions, including operations, client services, marketing, and trading support. Day-to-day responsibilities may include assisting in data analysis, preparing reports, supporting cross-functional projects, and learning to manage internal processes under guidance from senior team members. The trainee will participate in training programs, shadow experienced professionals, and contribute to improving workflows and client experience. Over time, the role is expected to develop into a junior management position, with increasing responsibility for decision-making and project ownership. Qualifications Strong analytical and problem-solving skills, with the ability to interpret data and generate clear insights. Solid communication and interpersonal skills, including the ability to collaborate effectively with cross-functional teams. Interest in financial markets, trading, and digital platforms; prior exposure to trading or finance is an advantage. Ability to learn quickly, adapt to a fast-paced environment, and manage multiple tasks with attention to detail. Bachelor’s degree in Business, Finance, Economics, Management, or a related field (recent graduates are encouraged to apply). Proficiency in Microsoft Office (Excel, PowerPoint, Word); familiarity with data analysis tools or CRM systems is a plus. Demonstrated integrity, professionalism, and commitment to ethical conduct in line with VIFX Digital’s values. Willingness to work on-site in the Jakarta Metropolitan Area and participate actively in structured training and development programs.",
+    "seniorityLevel": "Internship",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "The trainee will participate in training programs, shadow experienced professionals, and contribute to improving workflows and client experience.",
+      "Qualifications Strong analytical and problem-solving skills, with the ability to interpret data and generate clear insights.",
+      "Solid communication and interpersonal skills, including the ability to collaborate effectively with cross-functional teams.",
+      "Ability to learn quickly, adapt to a fast-paced environment, and manage multiple tasks with attention to detail.",
+      "Bachelor’s degree in Business, Finance, Economics, Management, or a related field (recent graduates are encouraged to apply).",
+      "Proficiency in Microsoft Office (Excel, PowerPoint, Word); familiarity with data analysis tools or CRM systems is a plus."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Qualifications Strong analytical and problem-solving skills, with the ability to interpret data and generate clear insights.",
+        "Solid communication and interpersonal skills, including the ability to collaborate effectively with cross-functional teams."
+      ],
+      "nice": [
+        "Proficiency in Microsoft Office (Excel, PowerPoint, Word); familiarity with data analysis tools or CRM systems is a plus."
+      ],
+      "pengalaman": [
+        "The trainee will participate in training programs, shadow experienced professionals, and contribute to improving workflows and client experience."
+      ],
+      "pendidikan": [
+        "Bachelor’s degree in Business, Finance, Economics, Management, or a related field (recent graduates are encouraged to apply)."
+      ],
+      "umum": [
+        "Ability to learn quickly, adapt to a fast-paced environment, and manage multiple tasks with attention to detail."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": "Bachelor’s degree in Business"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4497389523",
+    "title": "GoTo Financial - Data Scientist Intern - KYC",
+    "company": "GoTo Group",
+    "location": "Jakarta, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4497389523",
+    "description": "About The Role We are looking for a dynamic and energetic intern eager to tackle deep learning and computer vision challenges across various business areas in GoTo Financial. As part of the KYC Data Science Team, you will attend daily standups, collaborate on live production projects, and contribute to prototype development. What You Will Do Work with diverse data types, including images, videos, and text. Design, train, quantize, and deploy deep learning/computer vision models. Develop unit tests and documentation, while evaluating and benchmarking model performance. Communicate regularly with your supervisor or buddy for updates and feedback. What You Will Need Strong understanding of deep learning and computer vision for practical applications. Proficiency in deep learning frameworks such as PyTorch. Strong communication skills to understand business requirements and convey analytical results effectively. Ability to write clear and concise technical documentation. Capability to work both independently and collaboratively within a team. About The Team The GoTo KYC Data Science Team develops critical ML models and components that enhance the security and reliability of GoTo’s payment systems. Our team members come from diverse backgrounds, bringing expertise in mathematics, statistics, machine learning, and deep learning to solve complex business challenges in GoPay. We are passionate about both data science techniques and business impact, fostering a culture of continuous learning and collaboration through internal forums, discussions, and knowledge-sharing sessions. If you’re excited about working at the intersection of AI and financial technology, we’d love to have you on board! 🚀 About GoTo Group GoTo is the largest digital ecosystem in Indonesia. GoTo's mission is to 'empower progress' by offering technology infrastructure and solutions that help everyone to access and thrive in the digital economy. The GoTo ecosystem provides a wide range of services, including mobility, delivery, payments, financial services, and technology solutions for merchants. The ecosystem also provides e-commerce services through Tokopedia and banking services through its partnership with Bank Jago. About Gojek Gojek is Southeast Asia’s leading on-demand platform and pioneer of the multi-service ecosystem with over 2.5 million driver partners across the regions offering a wide range of services such as transportation, food delivery, logistics and more. With its mission to create impact at scale, Gojek is committed to resolving consumer problems and raising standards of living by connecting consumers to the best providers of goods and services in the market. About GoTo Financial GoTo Financial accelerates financial inclusion through its leading financial services and merchants solutions. Its consumer services include GoPay and GoPayLater and serve businesses of all sizes through Midtrans, Moka, GoBiz Plus, GoBiz, and Selly. With its trusted and inclusive ecosystem of products, GoTo Financial is open to new growth opportunities and aims to empower everyone to Make It Happen, Make It Together, Make It Last. GoTo and its business units, including Gojek and GoToFinancial (\"GoTo\") only post job opportunities on our official channels on our respective company websites and on LinkedIn. GoTo is not liable for any job postings or job offers that did not originate from us. You should conduct your own due diligence to prevent being victims of any fake job scams, if they did not originate from GoTo's official recruitment channels.",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Internship",
+    "applicants": "200",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Jakarta, Indonesia",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "What You Will Need Strong understanding of deep learning and computer vision for practical applications.",
+      "Strong communication skills to understand business requirements and convey analytical results effectively.",
+      "Ability to write clear and concise technical documentation.",
+      "Capability to work both independently and collaboratively within a team.",
+      "About The Team The GoTo KYC Data Science Team develops critical ML models and components that enhance the security and reliability of GoTo’s payment systems."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "What You Will Need Strong understanding of deep learning and computer vision for practical applications.",
+        "Strong communication skills to understand business requirements and convey analytical results effectively."
+      ],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Ability to write clear and concise technical documentation.",
+        "Capability to work both independently and collaboratively within a team.",
+        "About The Team The GoTo KYC Data Science Team develops critical ML models and components that enhance the security and reliability of GoTo’s payment systems."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505244272",
+    "title": "Quality Assurance Automation Engineer",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Yogyakarta, Yogyakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505244272",
+    "description": "Responsibilities 📝 Job Description: Build automated tests and driving product quality at every stage. You'll focus on both web (Next.js, React.js, TypeScript, and/or TailwindCSS) and backend (Golang) systems. 🔧 Responsibilities Write automated test cases for UI, API, and business logic. Identify regression risks and convert them into automation. Use tools like Cypress, Postman, and GitHub Actions for continuous validation. Collaborate with QA lead, PMs, and engineers to align on acceptance criteria. Create test documentation, logs, and maintain test dashboards. Requirements 3+ years in QA with solid automation experience. Experience testing Next.js, React.js, TypeScript, and/or TailwindCSS FE / Flutter apps. Familiar with API testing for Golang services. Knowledge of test design techniques and QA best practices.",
+    "seniorityLevel": "Mid-Senior level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 71,
+    "_reasons": [
+      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
+      "Skill cocok: Git, CSS, React, TypeScript",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 16,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "🔧 Responsibilities Write automated test cases for UI, API, and business logic.",
+      "Requirements 3+ years in QA with solid automation experience.",
+      "Experience testing Next.js, React.js, TypeScript, and/or TailwindCSS FE / Flutter apps.",
+      "Familiar with API testing for Golang services.",
+      "Knowledge of test design techniques and QA best practices."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [
+        "Familiar with API testing for Golang services."
+      ],
+      "pengalaman": [
+        "Requirements 3+ years in QA with solid automation experience.",
+        "Experience testing Next.js, React.js, TypeScript, and/or TailwindCSS FE / Flutter apps."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "🔧 Responsibilities Write automated test cases for UI, API, and business logic.",
+        "Knowledge of test design techniques and QA best practices."
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505240504",
+    "title": "Quality Assurance Intern",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Yogyakarta, Yogyakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505240504",
+    "description": "Responsibilities 🔍 Calling for final year students/freshgrad! 🔍 3-month internship with opportunity to become full-time permanent member 🙌🏻 Create and execute detailed, comprehensive and well-structured test plans and test cases Conduct comprehensive manual testing of our web application to ensure bug-free & high quality product Learn product's flow and new features Identify, record, document thoroughly and track bugs Perform thorough regression testing when bugs are resolved Liaise with internal teams (e.g. developers and product managers) to identify system requirements Monitor debugging process results and investigate the causes of non-conforming software Requirements Preferably final year student or freshgrad who can commit 8 hours/day Bachelor's degree in Computer Science/Information Technology or equivalent is preferable Working knowledge of tools, methods, and concepts of quality assurance Good communication skills, both verbal and written Excellent data collection and analysis skill Committed, self-motivated, & highly driven Strong analytical and problem-solving skill Independent and ready to go extra miles Critical, detailed, and meticulous",
+    "seniorityLevel": "Entry level",
+    "employmentType": "internship",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 63,
+    "_reasons": [
+      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 0,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "developers and product managers) to identify system requirements Monitor debugging process results and investigate the causes of non-conforming software Requirements Preferably fin"
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "developers and product managers) to identify system requirements Monitor debugging process results and investigate the causes of non-conforming software Requirements Preferably fin"
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": "Bachelor's degree in Computer Science"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4462993232",
+    "title": "T&T Consultant- ETP As A Service/Operate (SAP EWM) - SEA",
+    "company": "Deloitte",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4462993232",
+    "description": "Date: 3 Dec 2026 Service Line / Portfolios: Enterprise Technology & Performance Location: Jakarta, ID Are you ready to unleash your potential? At Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve. We believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices. Hence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals. We are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions. Ready to unleash your potential with us? Join the winning team now! Work you’ll do: You may be assigned as Level 1 AMS support or Level 2 AMS support between Business/Client IT Team, partnering systems, and Application Managed Services (AMS) team. In this role, you are expected To render AMS support for escalated issues by performing in-depth production incident (basic to medium level) troubleshooting, resolve any production incident and monitor the fixes to ensure correct resolution in accordance with the agreed scope and Service Level Agreement (SLA) stated in the contract To identify and perform problem management to reduce re-occurring issues/incidents. Present the root cause analysis to the right stakeholders and deliver the permanent fix (where applicable) within agreed time-frames and with quality. To lead discussions on high level solution design for medium to complex level enhancements, perform effort estimations for enhancements and ensure all considerations are taken for the end-to-end solutioning, to build, test, deliver the enhancements within the agreed timeframe and with quality. To maintain documentation according to firm standards, best practices, and standard operating procedures To fully comply with and adhere to all the standard AMS process & procedures that are developed, and client’s IT policies that applies. To actively participate and contribute to any Continuous Improvement initiatives on top of existing workload to further improve current processes within the organization or Client You may be assigned as part of project team member to implement the application. In this role, you are expected To support the project teams in delivery of our solution applications and in development of work products that addresses our clients’ business needs and help achieve their strategic goals. To support the project teams in developing presentation materials or documentations and in coordination of communications with the client. You will work with diverse and talented project team members to solve problems, improve performance, and generate value for our clients across all industries You will uphold the firm’s standards and ethos in working with fellow team members and in your interactions with the clients. You will be tasked to lead and/or coach Analyst and Consultant level members. You will support business development efforts by contributing directly to the preparation, development of proposals, presentations and publications Your role as a leader: At Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We connect our purpose and shared values to identify issues as well as to make an impact that matters to our clients, people and the communities. Additionally, Senior Analyst across our Firm are expected to: Demonstrate a strong commitment to personal learning and development. Understand how our daily work contributes to the priorities of the team and business. Understand the set expectations and demonstrate accountability in keeping personal performance on track. Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team. Demonstrate an appreciation for working with others. Understand what is fundamental to Deloitte’s success as a business. Demonstrate integrity and an awareness of strengths, differences, and personal impact. Develop their understanding of Deloitte and offer a fresh perspective. Requirements: A bachelor’s degree in information technology, Business Information Systems, Business, Engineering, Mathematics or related disciplines. Have at least 4-8 years’ experience working with the SAP S/4HANA or SAP ECC as a support team lead/member, implementation team lead/member of SAP EWM/ SAP MM Good knowledge of integration to other related modules/sub-modules to ensure ability to understand end to end business process and work independently to derive test data/scenarios and perform testing. Any experience within basic technical debugging is an added advantage. Have experience in delivering solutions on cloud or on-premise platforms Have experience working on traditional waterfall and/or Agile delivery approach Good command of English Language Ability to lead and/or facilitate discussions, engage stakeholders and drive positive outcomes Pro-active, resourceful, able to rally members to collaborate and deliver task assigned in a timely manner Flexibility to take on new solutions/applications where applicable and ensure successful integration and support for the business Willing to work based on clients’ business workdays and office hours and on rotation basis to support any critical or high request after client’s business office hours. Ability to travel if required, i.e. to be placed at Client’s site for the project Due to volume of applications, we regret that only shortlisted candidates will be notified. Please note that Deloitte will never reach out to you directly via messaging platforms to offer employment opportunities or request money, bank account details, passwords, one-time passwords (OTPs), or other sensitive personal information. If you receive a suspicious communication claiming to be from Deloitte, please verify its authenticity through our official channels before taking any action. Apply only for roles listed on the official Deloitte careers website, as all legitimate Deloitte career opportunities are published exclusively through this channel. Shortlisted candidates will only be contacted through official Deloitte email addresses ending with@deloitte.com . Requisition ID: 116461 In Indonesia, the services are provided by Imelda & Rekan and other related entities in Indonesia (\"Deloitte in Indonesia\"), which are affiliates of Deloitte Southeast Asia Ltd. Deloitte Southeast Asia Ltd is a member firm of Deloitte Touche Tohmatsu Limited. Deloitte in Indonesia, which is within the Deloitte Network, is the entity that is providing this Website.",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Full-time",
+    "applicants": "32",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 60,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "We are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.",
+      "Understand the set expectations and demonstrate accountability in keeping personal performance on track.",
+      "Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team.",
+      "Develop their understanding of Deloitte and offer a fresh perspective.",
+      "Requirements: A bachelor’s degree in information technology, Business Information Systems, Business, Engineering, Mathematics or related disciplines.",
+      "Any experience within basic technical debugging is an added advantage.",
+      "Ability to travel if required, i.e.",
+      "to be placed at Client’s site for the project Due to volume of applications, we regret that only shortlisted candidates will be notified."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Ability to travel if required, i.e."
+      ],
+      "nice": [],
+      "pengalaman": [
+        "We are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.",
+        "Any experience within basic technical debugging is an added advantage."
+      ],
+      "pendidikan": [
+        "Requirements: A bachelor’s degree in information technology, Business Information Systems, Business, Engineering, Mathematics or related disciplines."
+      ],
+      "umum": [
+        "Understand the set expectations and demonstrate accountability in keeping personal performance on track.",
+        "Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team.",
+        "Develop their understanding of Deloitte and offer a fresh perspective.",
+        "to be placed at Client’s site for the project Due to volume of applications, we regret that only shortlisted candidates will be notified.",
+        "Shortlisted candidates will only be contacted through official Deloitte email addresses ending with@deloitte.com ."
+      ],
+      "pengalaman_tahun": "min 4",
+      "pendidikan_min": "bachelor’s degree in information technology"
     },
     "_skor_cv": ""
   }
