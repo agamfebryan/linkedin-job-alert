@@ -1,69 +1,427 @@
 [
   {
-    "id": "4505251652",
-    "title": "QA Automation",
-    "company": "MSBU Konsultan",
-    "location": "Tangerang, Banten, Indonesia",
+    "id": "4505272531",
+    "title": "Web Developer",
+    "company": "SMK Telkom Banjarbaru",
+    "location": "Banjarbaru, South Kalimantan, Indonesia",
     "postedAt": "",
-    "url": "https://www.linkedin.com/jobs/view/4505251652",
-    "description": "Required Qualifications • Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field is preferred.• 2+ years of overall experience in software testing, with strong focus on automation.• Hands-on experience in Web, Mobile, and API automation using tools like Playwright, Appium, and REST-based tools.• Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code.• Experience working with automation frameworks such as BDD frameworks (e.g., Cucumber)• Good understanding of SDLC• Experience in designing test strategies, writing test cases (positive, negative, edge cases and exploratory testing)• Proficiency in SQL• Strong analytical and debugging skills, with the ability to trace failures across distributed systems• Working knowledge of CI/CD pipelines and version control systems (e.g. Git, GitLab CI, Jenkins) Preferred Qualifications• Experience in payment systems, financial technology, banking applications, or anti-fraud systems industry.• Experience in transaction reconciliation and data matching.• Experience in data pipelines, ETL/ELT processes",
+    "url": "https://www.linkedin.com/jobs/view/4505272531",
+    "description": "Company Description SMK Telkom Banjarbaru is a vocational high school specializing in Technology and Informatics, located in South Kalimantan. The school focuses on preparing students for careers in the digital and telecommunications industries through practical, industry-relevant education. Learners gain hands-on experience with modern technologies, software, and networks to build strong technical foundations. The environment encourages innovation, collaboration, and continuous improvement in line with current technology trends. Role Description This is a part-time, hybrid Web Developer role based in Banjarbaru, with some flexibility to work from home. The Web Developer will design, develop, and maintain web applications and sites that support the school’s educational and administrative activities. Day-to-day tasks include implementing front-end interfaces, building and optimizing back-end functionality, integrating databases, and ensuring responsive, user-friendly web experiences. The role also involves troubleshooting technical issues, collaborating with educators and staff to translate needs into technical solutions, and maintaining documentation for web projects. The Web Developer is expected to follow best practices in coding, security, and performance while contributing to ongoing improvements of the school’s digital platforms. Qualifications Candidates should possess strong Web Development and Programming skills. Candidates should possess Front-End Development and Web Design skills. Candidates should possess Back-End Web Development skills. Candidates should have experience with HTML, CSS, JavaScript, and at least one server-side language or framework. Candidates should be familiar with responsive design, cross-browser compatibility, and basic web security principles. Candidates should demonstrate problem-solving abilities, attention to detail, and the capacity to work both independently and in collaboration with school staff. A background in computer science, information technology, or related fields, and prior experience in educational or similar environments, is beneficial.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Part-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "Hybrid",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 78,
+    "_reasons": [
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: JavaScript, Git, HTML, CSS",
+      "Belum terlihat: Python, SQL"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 20,
+      "lokasi": 0,
+      "level": 8
+    },
+    "_requirements": [
+      "Learners gain hands-on experience with modern technologies, software, and networks to build strong technical foundations.",
+      "Day-to-day tasks include implementing front-end interfaces, building and optimizing back-end functionality, integrating databases, and ensuring responsive, user-friendly web experiences.",
+      "Qualifications Candidates should possess strong Web Development and Programming skills.",
+      "Candidates should possess Front-End Development and Web Design skills.",
+      "Candidates should possess Back-End Web Development skills.",
+      "Candidates should have experience with HTML, CSS, JavaScript, and at least one server-side language or framework.",
+      "Candidates should be familiar with responsive design, cross-browser compatibility, and basic web security principles.",
+      "Candidates should demonstrate problem-solving abilities, attention to detail, and the capacity to work both independently and in collaboration with school staff."
+    ],
+    "_req_struct": {
+      "wajib": [
+        "Qualifications Candidates should possess strong Web Development and Programming skills."
+      ],
+      "nice": [
+        "Candidates should be familiar with responsive design, cross-browser compatibility, and basic web security principles."
+      ],
+      "pengalaman": [
+        "Learners gain hands-on experience with modern technologies, software, and networks to build strong technical foundations.",
+        "Day-to-day tasks include implementing front-end interfaces, building and optimizing back-end functionality, integrating databases, and ensuring responsive, user-friendly web experiences.",
+        "Candidates should have experience with HTML, CSS, JavaScript, and at least one server-side language or framework.",
+        "A background in computer science, information technology, or related fields, and prior experience in educational or similar environments, is beneficial."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "Candidates should possess Front-End Development and Web Design skills.",
+        "Candidates should possess Back-End Web Development skills.",
+        "Candidates should demonstrate problem-solving abilities, attention to detail, and the capacity to work both independently and in collaboration with school staff."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505275268",
+    "title": "Golang Developer",
+    "company": "Entrepreneur Trust Digital | Entrust Digital",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505275268",
+    "description": "PT. Entrepreneur Trust Digital provide clients with our professional team which are adapt with all the latest technologies. Our services in IT Outsourcing are an efficient way to deliver IT solutions to any business to boost business performance. We are looking for talented individuals for Golang Developer Requirement: At least 2 year experience as Backend Developer - Golang (WAJIB) Experience in microservices project, and can make service in Restful API, GRPC (WAJIB) Experience in Redis or ElasticSearch (WAJIB) Experience in using Kafka or RabbitMQ (WAJIB) Experience is implementing clean code architecture (WAJIB) Understand agile SDLC concepts (WAJIB) Job type: Full-time Onsite ( Contract ) JAKARTA Client : BANK #jakarta #golang #javaspring #nodejs #programmer #lokerit #lokeritjakarta",
     "seniorityLevel": "Entry level",
     "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "RP",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "We are looking for talented individuals for Golang Developer Requirement: At least 2 year experience as Backend Developer - Golang (WAJIB) Experience in microservices project, and "
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [
+        "We are looking for talented individuals for Golang Developer Requirement: At least 2 year experience as Backend Developer - Golang (WAJIB) Experience in microservices project, and "
+      ],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505281162",
+    "title": "AI Engineer (join ASAP only)",
+    "company": "Diksha Technologies",
+    "location": "Gambir, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505281162",
+    "description": "Al Engineer Contract 3/6 months WFO Banking Industry Can join ASAP * 2-3 years of experience as an Al Engineer. * Prepare Al model integration plans and integrate Al models into banking systems. * Design and develop Al microservices for OCR, LLM, Embedding, and RAG solutions. * Manage Al system deployments on Kubernetes (AWS EKS) with GPU-enabled nodes. * Configure and maintain MLOps infrastructure, monitoring, and observability. * Optimize Al inference performance using ONNX, TensorRT, OpenVINO, and VLLM. * Analyze and improve system throughput, latency, GPU utilization, and KV cache efficiency. * Design and conduct load testing and performance benchmarking for Al services. * Develop scalable OCR microservices and APIS, including image preprocessing and post-processing. * Develop Multimodal RAG and Visual Question Answering (VQA) systems using VLMS.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 63,
+    "_reasons": [
+      "Lokasi cocok: Gambir, Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 0,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Al Engineer Contract 3/6 months WFO Banking Industry Can join ASAP * 2-3 years of experience as an Al Engineer.",
+      "Configure and maintain MLOps infrastructure, monitoring, and observability.",
+      "Design and conduct load testing and performance benchmarking for Al services."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [
+        "Al Engineer Contract 3/6 months WFO Banking Industry Can join ASAP * 2-3 years of experience as an Al Engineer."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "Configure and maintain MLOps infrastructure, monitoring, and observability.",
+        "Design and conduct load testing and performance benchmarking for Al services."
+      ],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4506373391",
+    "title": "Front-End Developer",
+    "company": "PT Berbinar Insightful Indonesia",
+    "location": "Greater Surabaya",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4506373391",
+    "description": "Web and Mobile Apps Developer Daftar Sekarang Deskripsi Pekerjaan Bertanggung jawab atas proses pengembangan website dan aplikasi mobile, dari perencanaan hingga implementasi Mencari referensi dan database yang relevan untuk mendukung pengembangan website Mencari dan mengumpulkan informasi terkait dengan website yang akan diluncurkan Menerjemahkan desain UI/UX yang dibuat oleh tim desain ke dalam kode HTML, CSS< dan PHP Laravel Memperbaharui tampilan landing page atau elemen website lainnya sesuai kebutuhan Membuat responsive website yang dapat diakses melalui smartphone Membagikan laporan terkait evaluasi website yang telah dibuat untuk perbaikan Melakukan perbaikan website berdasarkan hasil evaluasi yang diberikan staf Web and Mobile Apps Developer Melakukan uji coba website pada berbagai perangkat dan browser Memastikan website/aplikasi mobile dapat berfungsi dengan baik di berbagai perangkat Persyaratan Menguasai bahasa pemrograman seperti HTML, CSS, dan PHP Laravel Familiar dengan penggunaan Framework, Laravel, JavaScript, Tailwind CSS, Sever XAMPP, Laragon, dll Familiar dengan penggunaan Framework, Laravel, JavaScript, Tailwind CSS, Sever XAMPP, Laragon, dll Memiliki keahlian dalam menggunakan tools coding yang relevan untuk pengembangan website Mampu mengoperasikan Google Workspace Mampu mengimplementasikan konsep pengembangan yang telah direncanakan dan merancang database serta mengimplementasikannya Memiliki self-project atau sertifikat terkait pengembangan website dan aplikasi diutamakan Memiliki kemampuan komunikasi yang baik dan problem-solving yang efektif Mampu bekerja secara mandiri maupun berkolaborasi Daftar Sekarang Surabaya, Indonesia — Remote humanresource2.berbinar.in@gmail.com Web and Mobile Apps Developer Remote (WFH/WFA) Unpaid Silakan kirim CV lengkap Anda kepada kami untuk melamar posisi ini",
+    "seniorityLevel": "Not Applicable",
+    "employmentType": "Full-time",
+    "applicants": "37",
+    "sumber": "linkedin",
+    "mode_kerja": "Remote",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 70,
+    "_reasons": [
+      "Lokasi cocok: Greater Surabaya",
+      "Skill cocok: JavaScript, HTML, CSS",
+      "Belum terlihat: Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 15,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Web and Mobile Apps Developer Daftar Sekarang Deskripsi Pekerjaan Bertanggung jawab atas proses pengembangan website dan aplikasi mobile, dari perencanaan hingga implementasi Menca"
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Web and Mobile Apps Developer Daftar Sekarang Deskripsi Pekerjaan Bertanggung jawab atas proses pengembangan website dan aplikasi mobile, dari perencanaan hingga implementasi Menca"
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505256893",
+    "title": "Frontend Engineer",
+    "company": "Dealls – Jobs, CV & Mentoring",
+    "location": "Yogyakarta, Yogyakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505256893",
+    "description": "Responsibilities Develop, maintain, and improve the web frontend using modern JavaScript frameworks (React, Vue, or similar). Translate design mockups (Figma, Sketch) into clean, responsive UI. Ensure the application performs well across different devices and browsers. Optimize frontend performance, load times, and responsiveness. Write clean, reusable, and testable code; participate in code reviews. Integrate with backend services and APIs to fetch and manage data. Collaborate with product, design, and backend teams to shape new features. Debug and troubleshoot frontend issues. Stay updated on frontend best practices, frameworks, and technologies. Requirements Bachelor’s degree in Computer Science, Information Technology, or a related field. Minimum 1–2 years of experience as a Frontend Engineer / Frontend Developer. Proficient in JavaScript, TypeScript, and React.js (required). Familiar with the React ecosystem such as Redux / Zustand, React Query, and Next.js (a plus). Strong understanding of HTML5, CSS3, TailwindCSS, and responsive design principles. Experience working with RESTful APIs, API integration, and debugging. Solid understanding of version control systems, especially Git. Ability to work in a fast-paced and collaborative environment (Agile/Scrum). Strong problem-solving mindset and high attention to detail. Basic understanding of web performance optimization and frontend best practices. Experience with unit testing (Jest/Testing Library) is an advantage.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
     "applicants": "25",
     "sumber": "linkedin",
     "mode_kerja": "",
     "durasi": "",
     "gaji_tertera": "",
-    "_score": 83,
+    "_score": 89,
     "_reasons": [
-      "Lokasi cocok: Tangerang, Banten, Indonesia",
+      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
       "Level entry — cocok untuk fresh graduate / junior",
-      "Skill cocok: JavaScript, Python, SQL, Git",
-      "Belum terlihat: HTML, CSS"
+      "Skill cocok: JavaScript, Git, HTML, CSS, React, TypeScript",
+      "Belum terlihat: Python, SQL"
     ],
     "_subscores": {
       "dasar": 50,
-      "skill": 20,
+      "skill": 26,
       "lokasi": 5,
       "level": 8
     },
     "_requirements": [
-      "Required Qualifications",
-      "Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field is preferred.",
-      "2+ years of overall experience in software testing, with strong focus on automation.",
-      "Hands-on experience in Web, Mobile, and API automation using tools like Playwright, Appium, and REST-based tools.",
-      "Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code.",
-      "Experience working with automation frameworks such as BDD frameworks (e.g., Cucumber)",
-      "Good understanding of SDLC",
-      "Experience in designing test strategies, writing test cases (positive, negative, edge cases and exploratory testing)"
+      "Requirements Bachelor’s degree in Computer Science, Information Technology, or a related field.",
+      "Minimum 1–2 years of experience as a Frontend Engineer / Frontend Developer.",
+      "Proficient in JavaScript, TypeScript, and React.js (required).",
+      "Familiar with the React ecosystem such as Redux / Zustand, React Query, and Next.js (a plus).",
+      "Strong understanding of HTML5, CSS3, TailwindCSS, and responsive design principles.",
+      "Experience working with RESTful APIs, API integration, and debugging.",
+      "Solid understanding of version control systems, especially Git.",
+      "Ability to work in a fast-paced and collaborative environment (Agile/Scrum)."
     ],
     "_req_struct": {
       "wajib": [
-        "Required Qualifications",
-        "Strong programming skills in at least one language (Java, Python, or JavaScript) with the ability to write clean and maintainable automation code.",
-        "Strong analytical and debugging skills, with the ability to trace failures across distributed systems"
+        "Proficient in JavaScript, TypeScript, and React.js (required).",
+        "Strong understanding of HTML5, CSS3, TailwindCSS, and responsive design principles.",
+        "Solid understanding of version control systems, especially Git."
       ],
       "nice": [
-        "Git, GitLab CI, Jenkins) Preferred Qualifications"
+        "Familiar with the React ecosystem such as Redux / Zustand, React Query, and Next.js (a plus)."
       ],
       "pengalaman": [
-        "2+ years of overall experience in software testing, with strong focus on automation.",
-        "Hands-on experience in Web, Mobile, and API automation using tools like Playwright, Appium, and REST-based tools.",
-        "Experience working with automation frameworks such as BDD frameworks (e.g., Cucumber)",
-        "Experience in designing test strategies, writing test cases (positive, negative, edge cases and exploratory testing)",
-        "Experience in payment systems, financial technology, banking applications, or anti-fraud systems industry.",
-        "Experience in transaction reconciliation and data matching.",
-        "Experience in data pipelines, ETL/ELT processes"
+        "Minimum 1–2 years of experience as a Frontend Engineer / Frontend Developer.",
+        "Experience working with RESTful APIs, API integration, and debugging.",
+        "Experience with unit testing (Jest/Testing Library) is an advantage."
       ],
       "pendidikan": [
-        "Bachelor’s degree or above in Computer Science, Software Engineering, Information Technology, or a related field is preferred."
+        "Requirements Bachelor’s degree in Computer Science, Information Technology, or a related field."
       ],
       "umum": [
-        "Good understanding of SDLC",
-        "Working knowledge of CI/CD pipelines and version control systems (e.g."
+        "Ability to work in a fast-paced and collaborative environment (Agile/Scrum).",
+        "Basic understanding of web performance optimization and frontend best practices."
       ],
       "pengalaman_tahun": "min 2",
-      "pendidikan_min": "Bachelor’s degree"
+      "pendidikan_min": "Bachelor’s degree in Computer Science"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505271529",
+    "title": "Website Designer and Developer, Full-Stack – AI for Design and Code, Modern Frameworks, Client Websites from Concept to Launch, Full-Time in Ubud",
+    "company": "Gaia Digital Agency",
+    "location": "Ubud, Bali, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505271529",
+    "description": "Gaia Digital Agency is a studio in Ubud, Bali, where we design and build websites for clients, including hotels, villas, resorts and other hospitality brands. We are looking for one full-stack person who designs a client website and then develops it properly and quickly, from the first design through to launch. What you'll do • Design client websites using AI design tools such as Claude Design, while keeping the final visual decisions in your own hands • Develop each site on the modern framework that suits it, such as Next.js, React, Astro or Nuxt, using Node where a project needs it, together with static site generation or a headless CMS such as Payload • Manage hosting, deployment and launch, and continue caring for the site after it is live What we're looking for • Live client websites that you designed and developed yourself • Genuine full-stack work on modern frameworks, covering the front-end, the build, the back-end and deployment, not page-builder-only work • Daily use of AI tools for both design and development, such as Claude Design, Claude Code, Cursor, or another agentic workflow • A strong visual design eye combined with clean, reliable code • Comfortable working with clients in English • A plus: hospitality, villa, hotel, luxury or brand websites This is a full-time, on-site role at our studio in Ubud, Bali. Candidates who are relocating to Bali are welcome. To apply, send a portfolio link or examples of live sites you designed and built, your expected monthly salary, and your notice period.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 66,
+    "_reasons": [
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git, React",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 8,
+      "lokasi": 0,
+      "level": 8
+    },
+    "_requirements": [
+      "Candidates who are relocating to Bali are welcome."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Candidates who are relocating to Bali are welcome."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505267835",
+    "title": "Ecommerce Specialist (Adv Ecommerce)",
+    "company": "ASA Indonesia",
+    "location": "Yogyakarta, Yogyakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505267835",
+    "description": "Company Description ASA Indonesia is a forward-thinking, tech-driven Fast-Moving Consumer Goods (FMCG) company headquartered in Yogyakarta. The organization combines cutting-edge technology with deep market insights to deliver products that meet the evolving needs of consumers. ASA Indonesia focuses on building strong, impactful brands that connect with customers and stand out in competitive markets. Team members collaborate in a dynamic environment that values innovation, excellence, and measurable results. Joining ASA Indonesia means contributing to a company that aims to shape the future of FMCG and turn bold ideas into lasting success. Scope of Work :  Menjalankan eksekusi harian operasional toko, meliputi listing produk, dekorasi toko, stok, pembaruan harga/promosi, dan pengelolaan campaign ads. Job Description : a. Menginput dan memperbarui listing produk (nama, deskripsi, gambar, harga) b. Memperbarui dekorasi toko yang dikelola c. Melakukan setup dan monitoring campaign ads harian d. Memantau ketersediaan stok dan berkoordinasi untuk restock e. Melakukan setup promosi toko (voucher, flash sale, bundle deal) f. Berkoordinasi dengan role lain dalam rangka meningkatkan performa toko Key Objective Menjalankan operasional toko secara efektif dan efisien untuk mendukung target penjualan Metrics operational Jumlah campaign iklan aktif, Ad Spend/Budget terserap, Ad Impression, Ad CTR, Store/Product Page Views, Conversion Rate (CVR), Jumlah SKU/listing aktif & teroptimasi, Jumlah promo/kampanye platform (flash sale, campaign TikTok Shop) diikuti. Key Result a. GMV TikTok Shop b. GMV Shopee c. CAP TikTok Shop d. CAP Shopee e. Shop Performance Score f. Return Rate",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Full-time",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 63,
+    "_reasons": [
+      "Lokasi cocok: Yogyakarta, Yogyakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Belum terlihat: JavaScript, Python, SQL, Git"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 0,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Company Description ASA Indonesia is a forward-thinking, tech-driven Fast-Moving Consumer Goods (FMCG) company headquartered in Yogyakarta."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [
+        "Company Description ASA Indonesia is a forward-thinking, tech-driven Fast-Moving Consumer Goods (FMCG) company headquartered in Yogyakarta."
+      ],
+      "pengalaman_tahun": "",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505281121",
+    "title": "QA Manual Tester",
+    "company": "Entrepreneur Trust Digital | Entrust Digital",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505281121",
+    "description": "PT. Entrepreneur Trust Digital provide clients with our professional team which are adapt with all the latest technologies. Our services in IT Outsourcing are an efficient way to deliver IT solutions to any business to boost business performance. We are looking for talented individuals in QA Manual position. Rincian Pekerjaan: Membuat dokumen skenario testing WAJIB Membuat skenario tes positif dan negatif WAJIB Melakukan pengujian terhadap platform BRI Secara fungsional, data dan performance Membuat dokumen hasil testing sesuai dengan standar BRI Melakukan user acceptance test Membuat dokumen berita acara UAT sesuai fitur dan fungsi Requirements: Memiliki pengalaman minimal 1-2 tahun Testing dalam web, API, dan aplikasi mobile WAJIB Kemampuan yang kuat dalam penggunaan tools perfomance test untuk load test dan stress test seperti Jmeter, Locust Memiliki keterampilan problem solving, komunikasi dan kolaborasi yang sangat baik. Klien : Bank Company , Jakarta Full Onsite Senin - Jumat",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 1",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505263746",
+    "title": "QA Manual",
+    "company": "Entrepreneur Trust Digital | Entrust Digital",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505263746",
+    "description": "PT. Entrepreneur Trust Digital provide clients with our professional team which are adapt with all the latest technologies. Our services in IT Outsourcing are an efficient way to deliver IT solutions to any business to boost business performance. We are looking for talented individuals in QA Manual position. Rincian Pekerjaan: Membuat dokumen skenario testing WAJIB Membuat skenario tes positif dan negatif WAJIB Melakukan pengujian terhadap platform BRI Secara fungsional, data dan performance Membuat dokumen hasil testing sesuai dengan standar BRI Melakukan user acceptance test Membuat dokumen berita acara UAT sesuai fitur dan fungsi Requirements: Memiliki pengalaman minimal 2 tahun Testing dalam web, API, dan aplikasi mobile WAJIB Kemampuan yang kuat dalam penggunaan tools perfomance test untuk load test dan stress test seperti Jmeter, Locust Memiliki keterampilan problem solving, komunikasi dan kolaborasi yang sangat baik. Klien : Bank Company , Jakarta Full Onsite Senin - Jumat",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
     },
     "_skor_cv": ""
   }
