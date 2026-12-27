@@ -1,1 +1,145 @@
-[]
+[
+  {
+    "id": "4505512193",
+    "title": "Middleware Engineer",
+    "company": "Entrepreneur Trust Digital | Entrust Digital",
+    "location": "Jakarta Metropolitan Area",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505512193",
+    "description": "PT. Entrepreneur Trust Digital provide clients with our professional team which are adapt with all the latest technologies. Our services in IT Outsourcing are an efficient way to deliver IT solutions to any business to boost business performance. We are looking for talented individuals for Middleware Requirements Min pengalaman 2 tahun di Middleware/API Developer/semacamnya Berpengalaman dengan OAuth 2.0, JWT atau semacamnya Sering melakukan integrasi antar platform Memiliki pengalaman menggunakan WebMethods (WAJIB) Memiliki pengalaman atau familiar dengan Cloud Apps menjadi nilai plus Memiliki pengalaman di industri perbankan menjadi nilai plus klien : Bank Full onsite Jakarta ( Monday - Friday ) #dotnet #Netdeveloper #jakarta #onsite",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "rp",
+    "_score": 68,
+    "_reasons": [
+      "Lokasi cocok: Jakarta Metropolitan Area",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Git",
+      "Belum terlihat: JavaScript, Python, SQL, HTML"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 5,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [],
+      "umum": [],
+      "pengalaman_tahun": "min 2",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505509708",
+    "title": "Data Implementor (Project Based)",
+    "company": "Hitopia.id",
+    "location": "Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505509708",
+    "description": "Bachelor's degree in IT, Information Systems, Computer Science, Statistics, or related fields Minimum 1 year of experience as a Data Engineer, Data Analyst, ETL Developer, QA Data/DWH Tester, or a similar data role Strong SQL skills : complex joins, subqueries, CTEs, window functions, aggregation, and data reconciliation across sources Solid understanding of data warehouse concepts : fact and dimension tables, data granularity, star schema, and historical data handling Hands-on experience with ETL or data migration (e.g., Pentaho, SSIS, Talend, Airflow, ADF, or similar) Experience with Python (pandas) for data processing and validation Experience in data quality checks: duplicates, missing data, row count and control total validation Familiar with Jira or similar ticketing tools Comfortable with a >80% client-facing, onsite role, and able to work independently Willing to travel and be stationed at depo sites for about 1.5 months per site, rotating between locations",
+    "seniorityLevel": "Mid-Senior level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 65,
+    "_reasons": [
+      "Lokasi cocok: Jakarta, Indonesia",
+      "Skill cocok: Python, SQL",
+      "Belum terlihat: JavaScript, Git, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 10,
+      "lokasi": 5,
+      "level": 0
+    },
+    "_requirements": [
+      "Bachelor's degree in IT, Information Systems, Computer Science, Statistics, or related fields Minimum 1 year of experience as a Data Engineer, Data Analyst, ETL Developer, QA Data/"
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [],
+      "pengalaman": [],
+      "pendidikan": [
+        "Bachelor's degree in IT, Information Systems, Computer Science, Statistics, or related fields Minimum 1 year of experience as a Data Engineer, Data Analyst, ETL Developer, QA Data/"
+      ],
+      "umum": [],
+      "pengalaman_tahun": "min 1",
+      "pendidikan_min": "Bachelor's degree"
+    },
+    "_skor_cv": ""
+  },
+  {
+    "id": "4505508379",
+    "title": "Data Scientist (ASAP Joiner)",
+    "company": "Diksha Technologies",
+    "location": "Gambir, Jakarta, Indonesia",
+    "postedAt": "",
+    "url": "https://www.linkedin.com/jobs/view/4505508379",
+    "description": "Data Scientist Contract 3/6 months WFO Banking Industry join ASAP only Qualifications 2–3 years of experience as a Data Scientist or in a similar role. Strong experience in Python, SQL, and machine learning frameworks. Experience in developing, training, evaluating, and optimizing machine learning and deep learning models. Familiarity with statistical analysis, data mining, feature engineering, and predictive modeling. Experience with AI/ML technologies, including LLM, NLP, OCR, and RAG, is preferred. Banking industry experience is preferred. Responsibilities Collect, process, and analyze structured and unstructured data to identify patterns and generate insights. Develop and implement machine learning and AI models to address business requirements. Perform data preprocessing, feature engineering, model training, and validation. Evaluate and optimize model performance, accuracy, and scalability. Develop predictive analytics and statistical models to support business decision-making. Collaborate with AI Engineers and other technical teams to integrate ML models into existing systems. Monitor model performance and identify opportunities for continuous improvement.",
+    "seniorityLevel": "Entry level",
+    "employmentType": "Contract",
+    "applicants": "25",
+    "sumber": "linkedin",
+    "mode_kerja": "On-site",
+    "durasi": "",
+    "gaji_tertera": "",
+    "_score": 73,
+    "_reasons": [
+      "Lokasi cocok: Gambir, Jakarta, Indonesia",
+      "Level entry — cocok untuk fresh graduate / junior",
+      "Skill cocok: Python, SQL",
+      "Belum terlihat: JavaScript, Git, HTML, CSS"
+    ],
+    "_subscores": {
+      "dasar": 50,
+      "skill": 10,
+      "lokasi": 5,
+      "level": 8
+    },
+    "_requirements": [
+      "Data Scientist Contract 3/6 months WFO Banking Industry join ASAP only Qualifications 2–3 years of experience as a Data Scientist or in a similar role.",
+      "Strong experience in Python, SQL, and machine learning frameworks.",
+      "Experience in developing, training, evaluating, and optimizing machine learning and deep learning models.",
+      "Familiarity with statistical analysis, data mining, feature engineering, and predictive modeling.",
+      "Experience with AI/ML technologies, including LLM, NLP, OCR, and RAG, is preferred.",
+      "Banking industry experience is preferred.",
+      "Develop and implement machine learning and AI models to address business requirements.",
+      "Evaluate and optimize model performance, accuracy, and scalability."
+    ],
+    "_req_struct": {
+      "wajib": [],
+      "nice": [
+        "Familiarity with statistical analysis, data mining, feature engineering, and predictive modeling."
+      ],
+      "pengalaman": [
+        "Data Scientist Contract 3/6 months WFO Banking Industry join ASAP only Qualifications 2–3 years of experience as a Data Scientist or in a similar role.",
+        "Strong experience in Python, SQL, and machine learning frameworks.",
+        "Experience in developing, training, evaluating, and optimizing machine learning and deep learning models.",
+        "Experience with AI/ML technologies, including LLM, NLP, OCR, and RAG, is preferred.",
+        "Banking industry experience is preferred."
+      ],
+      "pendidikan": [],
+      "umum": [
+        "Develop and implement machine learning and AI models to address business requirements.",
+        "Evaluate and optimize model performance, accuracy, and scalability."
+      ],
+      "pengalaman_tahun": "min 3",
+      "pendidikan_min": ""
+    },
+    "_skor_cv": ""
+  }
+]
